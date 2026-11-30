@@ -8,16 +8,16 @@ function OverviewImage({ image, className = "", sizes }) {
 
   return (
     <div
-      className={`relative w-full overflow-hidden rounded-[5px] ${className}`}
+      className={`relative w-full  overflow-hidden rounded-[5px] ${className}`}
     >
       <Image
         src={image.src}
         alt={image.alt ?? ""}
         fill
-        quality={75}
+        quality={90}
         decoding="async"
         sizes={sizes}
-        className="object-cover"
+        className="object-cover object-center"
       />
     </div>
   );

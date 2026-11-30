@@ -104,18 +104,7 @@ export function BlogTable({ blogs = [], onDelete, isDeleting = false }) {
                 {/* ACTIONS */}
                 <td className="px-5 py-4">
                   <div className="flex items-center gap-2">
-                    {/* {blog.status === "published" && (
-                      <Link
-                        href={`/blog/${blog.slug}`}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        aria-label={`View ${blog.title}`}
-                        title="View blog"
-                        className="rounded-lg p-2 text-foreground/50 transition-colors hover:bg-foreground/10 hover:text-foreground"
-                      >
-                        <HiOutlineExternalLink className="text-lg" />
-                      </Link>
-                    )} */}
+          
 
                     <Link
                       href={`/admin/blogs/${blog.slug}/edit`}

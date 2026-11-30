@@ -96,7 +96,7 @@ export const mobileAppDevelopment = {
     title: "READY TO BUILD YOUR CUSTOM MOBILE APP DEVELOPMENT SUCCESS STORY?",
 
     description:
-      "Bring Your App Idea to Reality — Talk to Our App Development Experts Today.",
+      "Bring Your App Idea to Reality Talk to Our App Development Experts Today.",
 
     background: "/images/service/ready-to-develop.webp",
 

@@ -20,11 +20,11 @@ function ProcessCard({ step }) {
         </div>
       )}
 
-      <h3 className="font-sans text-[clamp(22px,2vw,32px)] font-medium uppercase leading-tight">
+      <h3 className="font-sans text-[clamp(22px,2vw,26px)] font-medium uppercase leading-tight">
         {step.title}
       </h3>
 
-      <p className="mt-3 text-sm leading-relaxed text-black sm:text-base">
+      <p className="mt-3 text-xs leading-relaxed text-black sm:text-sm">
         {step.description}
       </p>
     </article>
@@ -36,7 +36,6 @@ function ProcessStep({ step, index }) {
 
   return (
     <li className="relative flex min-w-0 flex-col pl-10 lg:grid lg:grid-rows-[300px_32px_300px] lg:justify-items-center lg:pl-0">
-      {/* Timeline Dot */}
       <span
         aria-hidden="true"
         className={`absolute left-0 top-8 z-10 h-4 w-4 rounded-full border-2 border-white lg:static lg:row-start-2 lg:self-center lg:justify-self-center ${
@@ -44,7 +43,6 @@ function ProcessStep({ step, index }) {
         }`}
       />
 
-      {/* Card */}
       <div
         className={`w-full max-w-[300px] ${
           isTop
@@ -63,13 +61,11 @@ function ProcessTimeline({ steps }) {
 
   return (
     <div className="relative mx-auto mt-14 max-w-7xl">
-      {/* Mobile vertical line */}
       <div
         aria-hidden="true"
         className="absolute bottom-8 left-[7px] top-8 w-[2px] bg-brand-primary lg:hidden"
       />
 
-      {/* Desktop line from first dot to last dot */}
       <div
         aria-hidden="true"
         className="absolute left-[10%] right-[10%] top-[315px] hidden h-[2px] bg-gradient-to-r from-brand-primary via-brand-primary to-white lg:block"
@@ -103,11 +99,10 @@ export function ServiceProcess({
       className="w-full px-5 py-16 sm:px-8 lg:px-12 lg:py-24"
     >
       <div className="mx-auto max-w-7xl">
-        {/* Heading and description */}
         <div className="grid items-start gap-8 lg:grid-cols-2 lg:gap-12">
           <h2
             id="service-process-heading"
-            className="max-w-[600px] font-sans text-[clamp(30px,4vw,64px)] font-normal uppercase leading-[1.1] tracking-tight text-brand-primary"
+            className="max-w-[600px] font-sans text-[clamp(30px,4vw,54px)] font-normal uppercase leading-[1.1] tracking-tight text-brand-primary"
           >
             {heading}
           </h2>
