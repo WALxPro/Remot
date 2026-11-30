@@ -138,7 +138,7 @@ export const aiDevelopment = {
     ],
     "background": "/images/service/ready-work.webp",
     "image": {
-      "src": "/images/service/ai-development/launch.webp",
+      "src": "/images/service/ai-development/launch-ai.webp",
       "alt": "AI Development solutions and project outcomes"
     },
     "cta": {
