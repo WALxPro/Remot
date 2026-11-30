@@ -1,6 +1,6 @@
 import { redirect } from "next/navigation";
 
-import { AdminLoginForm } from "@/components/admins/auth/AdminLoginForm";
+import { AdminLoginForm } from "@/components/admin/auth/AdminLoginForm";
 import { getCurrentAdmin } from "@/server/modules/auth/auth.guard";
 
 export const metadata = {

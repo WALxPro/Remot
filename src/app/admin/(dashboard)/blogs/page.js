@@ -1,4 +1,4 @@
-import { BlogList } from "@/components/admins/blogs/BlogList";
+import { BlogList } from "@/components/admin/blogs/BlogList";
 import { requireAdmin } from "@/server/modules/auth/auth.guard";
 
 export const metadata = {

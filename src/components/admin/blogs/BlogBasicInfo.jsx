@@ -1,5 +1,5 @@
-import { AdminCard } from "@/components/admins/ui/AdminCard";
-import { AdminField, AdminInput, AdminTextarea } from "@/components/admins/ui/AdminField";
+import { AdminCard } from "@/components/admin/ui/AdminCard";
+import { AdminField, AdminInput, AdminTextarea } from "@/components/admin/ui/AdminField";
 import { useFormContext } from "react-hook-form";
 
 export function BlogBasicInfo({ slug }) {

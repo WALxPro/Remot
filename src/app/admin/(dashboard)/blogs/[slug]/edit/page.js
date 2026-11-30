@@ -1,5 +1,5 @@
-import { BlogForm } from "@/components/admins/blogs/BlogForm";
-import { PageHeader } from "@/components/admins/ui/PageHeader";
+import { BlogForm } from "@/components/admin/blogs/BlogForm";
+import { PageHeader } from "@/components/admin/ui/PageHeader";
 import { notFound } from "next/navigation";
 import { getBlogBySlug } from "@/server/modules/blog/blog.service";
 

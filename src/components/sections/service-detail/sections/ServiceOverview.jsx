@@ -6,19 +6,37 @@ import { Paragraph } from "@/components/ui/Paragraph";
 function OverviewImage({ image, className = "", sizes }) {
   if (!image?.src) return null;
 
+  const isVideo =
+    image.type === "video" ||
+    /\.(mp4|webm|ogg)(\?.*)?$/i.test(image.src);
+
   return (
     <div
-      className={`relative w-full  overflow-hidden rounded-[5px] ${className}`}
+      className={`relative w-full overflow-hidden rounded-[5px] ${className}`}
     >
-      <Image
-        src={image.src}
-        alt={image.alt ?? ""}
-        fill
-        quality={90}
-        decoding="async"
-        sizes={sizes}
-        className="object-cover object-center"
-      />
+      {isVideo ? (
+        <video
+          src={image.src}
+          autoPlay
+          muted
+          loop
+          playsInline
+          preload="metadata"
+          poster={image.poster}
+          aria-label={image.alt}
+          className="absolute inset-0 h-full w-full object-cover object-center"
+        />
+      ) : (
+        <Image
+          src={image.src}
+          alt={image.alt ?? ""}
+          fill
+          quality={90}
+          decoding="async"
+          sizes={sizes}
+          className="object-cover object-center"
+        />
+      )}
     </div>
   );
 }

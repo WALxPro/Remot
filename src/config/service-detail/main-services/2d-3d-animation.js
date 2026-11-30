@@ -31,16 +31,20 @@ export const animation2D3D = {
       "Animation has the power to transform ordinary ideas into engaging visual experiences. Our professional 2D and 3D animators combine creative storytelling, artistic expertise, and modern animation techniques to bring your vision to life. Whether you need animated characters, realistic 3D models, promotional videos, or dynamic motion graphics, we create animations tailored to your project requirements. From initial concepts to polished animation sequences, our team focuses on smooth movement, visual consistency, and attention to detail. Let us help you communicate your ideas through memorable and visually compelling animations.",
 
     images: {
-      primary: {
-        src: "/images/service/2d-3d-animation/about-1.webp",
-        alt: "Professional 2D and 3D animated character designs",
-      },
+  primary: {
+    src: "https://res.cloudinary.com/daterfw1n/video/upload/v1796064576/race_enqmww.mp4",
+    alt: "Professional 2D and 3D animated character designs",
+    type: "video",
+    poster: "/images/service/2d-3d-animation/about-1.webp",
+  },
 
-      secondary: {
-        src: "/images/service/2d-3d-animation/about-2.webp",
-        alt: "Creative 3D animation and digital motion graphics",
-      },
-    },
+  secondary: {
+    src: "https://res.cloudinary.com/daterfw1n/video/upload/v1796064564/compress_quality_uwex46.mp4",
+    alt: "Creative 3D animation and digital motion graphics",
+    type: "video",
+    poster: "/images/service/2d-3d-animation/about-2.webp",
+  },
+},
 
     cta: {
       label: "Let's Connect",

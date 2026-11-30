@@ -1,5 +1,5 @@
-import { AdminHeader } from "@/components/admins/layout/AdminHeader";
-import { AdminSidebar } from "@/components/admins/layout/AdminSidebar";
+import { AdminHeader } from "@/components/admin/layout/AdminHeader";
+import { AdminSidebar } from "@/components/admin/layout/AdminSidebar";
 
 import { requireAdmin } from "@/server/modules/auth/auth.guard";
 

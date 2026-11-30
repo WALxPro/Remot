@@ -8,7 +8,7 @@ import {
   HiOutlineTrash,
 } from "react-icons/hi";
 import Image from "next/image";
-import { AdminCard } from "@/components/admins/ui/AdminCard";
+import { AdminCard } from "@/components/admin/ui/AdminCard";
 import { Controller, useFormContext, useWatch } from "react-hook-form";
 
 const ALLOWED_TYPES = [

@@ -4,8 +4,8 @@ import {
 } from "react-icons/hi";
 
 import { BlogStatus } from "./BlogStatus";
-import { AdminCard } from "@/components/admins/ui/AdminCard";
-import { AdminField, AdminInput } from "@/components/admins/ui/AdminField";
+import { AdminCard } from "@/components/admin/ui/AdminCard";
+import { AdminField, AdminInput } from "@/components/admin/ui/AdminField";
 import { useFormContext, useWatch } from "react-hook-form";
 
 export function BlogPublish({ onSave, isSaving = false }) {

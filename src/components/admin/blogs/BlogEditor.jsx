@@ -3,7 +3,7 @@
 import dynamic from "next/dynamic";
 import { Controller, useFormContext } from "react-hook-form";
 
-import { AdminCard } from "@/components/admins/ui/AdminCard";
+import { AdminCard } from "@/components/admin/ui/AdminCard";
 
 const Editor = dynamic(
   () =>

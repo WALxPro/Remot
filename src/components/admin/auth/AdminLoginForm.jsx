@@ -16,7 +16,7 @@ import { Button } from "@/components/ui/Button";
 import {
   AdminField,
   AdminInput,
-} from "@/components/admins/ui/AdminField";
+} from "@/components/admin/ui/AdminField";
 
 import { useAuth } from "@/hooks/useAuth";
 import { loginSchema } from "@/server/modules/auth/auth.schema";

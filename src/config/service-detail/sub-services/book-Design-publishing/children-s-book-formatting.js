@@ -32,12 +32,12 @@ export const childrensBookFormatting = {
 
     images: {
       primary: {
-        src: "/images/service/children-s-book-formatting/about-1.webp",
+        src: "/images/service/book-design-publishing/children-s-book-formatting/about-1.webp",
         alt: "Professionally formatted children's book featuring colorful illustrations and readable typography",
       },
 
       secondary: {
-        src: "/images/service/children-s-book-formatting/about-2.webp",
+        src: "/images/service/book-design-publishing/children-s-book-formatting/about-2.webp",
         alt: "Children's picture book layouts featuring creative illustration and text placement",
       },
     },
