@@ -32,12 +32,12 @@ export const illustrationDigitalArt = {
 
     images: {
       primary: {
-        src: "/images/service/illustration-digital-art/about-1.webp",
+        src: "/images/service/illustration-digital-art/about-1-illustration.webp",
         alt: "Creative digital illustration featuring imaginative characters",
       },
 
       secondary: {
-        src: "/images/service/illustration-digital-art/about-2.webp",
+        src: "/images/service/illustration-digital-art/about-2-illustration.webp",
         alt: "Professional digital painting and concept artwork",
       },
     },

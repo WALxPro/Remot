@@ -32,12 +32,12 @@ export const customIllustrations = {
 
     images: {
       primary: {
-        src: "/images/service/custom-illustrations/about-1.webp",
+        src: "/images/service/illustration-digital-art/custom-illustrations/about-1.webp",
         alt: "Original custom illustrations featuring creative digital artwork",
       },
 
       secondary: {
-        src: "/images/service/custom-illustrations/about-2.webp",
+        src: "/images/service/illustration-digital-art/custom-illustrations/about-2.webp",
         alt: "Professional custom illustrations in different artistic styles",
       },
     },
@@ -169,7 +169,7 @@ export const customIllustrations = {
     background: "/images/service/ready-work.webp",
 
     image: {
-      src: "/images/service/custom-illustrations/launch.webp",
+      src: "/images/service/illustration-digital-art/launch.webp",
       alt: "Collection of personalized digital artwork and professional custom illustrations",
     },
 

@@ -32,12 +32,12 @@ export const storyboarding = {
 
     images: {
       primary: {
-        src: "/images/service/storyboarding/about-1.webp",
+        src: "/images/service/illustration-digital-art/storyboarding/about-1.webp",
         alt: "Professional storyboard sketches featuring cinematic scene compositions",
       },
 
       secondary: {
-        src: "/images/service/storyboarding/about-2.webp",
+        src: "/images/service/illustration-digital-art/storyboarding/about-2.webp",
         alt: "Detailed storyboard panels showing character movement and camera angles",
       },
     },
@@ -169,7 +169,7 @@ export const storyboarding = {
     background: "/images/service/ready-work.webp",
 
     image: {
-      src: "/images/service/storyboarding/launch.webp",
+      src: "/images/service/illustration-digital-art/launch.webp",
       alt: "Collection of professional storyboard panels and cinematic scene illustrations",
     },
 

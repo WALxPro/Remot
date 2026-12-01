@@ -32,12 +32,12 @@ export const characterDesignDevelopment = {
 
     images: {
       primary: {
-        src: "/images/service/character-design-and-development/about-1.webp",
+        src: "/images/service/illustration-digital-art/character-design-and-development/about-1.webp",
         alt: "Professional character design featuring original character concepts",
       },
 
       secondary: {
-        src: "/images/service/character-design-and-development/about-2.webp",
+        src: "/images/service/illustration-digital-art/character-design-and-development/about-2.webp",
         alt: "Digital character development featuring expressions and poses",
       },
     },
@@ -169,7 +169,7 @@ export const characterDesignDevelopment = {
     background: "/images/service/ready-work.webp",
 
     image: {
-      src: "/images/service/character-design-and-development/launch.webp",
+      src: "/images/service/illustration-digital-art/launch.webp",
       alt: "Collection of original character designs and professional digital character artwork",
     },
 

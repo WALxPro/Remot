@@ -24,7 +24,7 @@ function OverviewImage({ image, className = "", sizes }) {
           preload="metadata"
           poster={image.poster}
           aria-label={image.alt}
-          className="absolute inset-0 h-full w-full object-cover object-center"
+          className="absolute inset-0 h-full w-full object-contain object-center"
         />
       ) : (
         <Image
@@ -34,7 +34,7 @@ function OverviewImage({ image, className = "", sizes }) {
           quality={90}
           decoding="async"
           sizes={sizes}
-          className="object-cover object-center"
+          className="object-contain object-center"
         />
       )}
     </div>

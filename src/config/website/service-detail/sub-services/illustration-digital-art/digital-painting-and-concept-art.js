@@ -32,12 +32,12 @@ export const digitalPaintingConceptArt = {
 
     images: {
       primary: {
-        src: "/images/service/digital-painting-and-concept-art/about-1.webp",
+        src: "/images/service/illustration-digital-art/digital-painting-and-concept-art/about-1.webp",
         alt: "Professional digital painting featuring an immersive fantasy landscape",
       },
 
       secondary: {
-        src: "/images/service/digital-painting-and-concept-art/about-2.webp",
+        src: "/images/service/illustration-digital-art/digital-painting-and-concept-art/about-2.webp",
         alt: "Detailed concept art featuring imaginative environments and characters",
       },
     },
@@ -169,7 +169,7 @@ export const digitalPaintingConceptArt = {
     background: "/images/service/ready-work.webp",
 
     image: {
-      src: "/images/service/digital-painting-and-concept-art/launch.webp",
+      src: "/images/service/illustration-digital-art/launch.webp",
       alt: "Professional digital painting and concept art featuring cinematic fantasy environments",
     },
 

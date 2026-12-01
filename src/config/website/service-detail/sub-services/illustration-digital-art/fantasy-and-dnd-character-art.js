@@ -32,12 +32,12 @@ export const fantasyDndCharacterArt = {
 
     images: {
       primary: {
-        src: "/images/service/fantasy-and-dnd-character-art/about-1.webp",
+        src: "/images/service/illustration-digital-art/fantasy-and-dnd-character-art/about-1.webp",
         alt: "Custom fantasy character illustration featuring detailed armor and magical elements",
       },
 
       secondary: {
-        src: "/images/service/fantasy-and-dnd-character-art/about-2.webp",
+        src: "/images/service/illustration-digital-art/fantasy-and-dnd-character-art/about-2.webp",
         alt: "Professional DnD character artwork featuring a fantasy adventuring party",
       },
     },
@@ -169,7 +169,7 @@ export const fantasyDndCharacterArt = {
     background: "/images/service/ready-work.webp",
 
     image: {
-      src: "/images/service/fantasy-and-dnd-character-art/launch.webp",
+      src: "/images/service/illustration-digital-art/launch.webp",
       alt: "Professional fantasy artwork featuring DnD characters and mythical creatures",
     },
 

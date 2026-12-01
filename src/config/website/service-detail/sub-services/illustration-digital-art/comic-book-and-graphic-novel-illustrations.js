@@ -32,12 +32,12 @@ export const comicBookGraphicNovelIllustrations = {
 
     images: {
       primary: {
-        src: "/images/service/comic-book-and-graphic-novel-illustrations/about-1.webp",
+        src: "/images/service/illustration-digital-art/comic-book-and-graphic-novel-illustrations/about-1.webp",
         alt: "Professional comic book illustration featuring expressive characters and dynamic panels",
       },
 
       secondary: {
-        src: "/images/service/comic-book-and-graphic-novel-illustrations/about-2.webp",
+        src: "/images/service/illustration-digital-art/comic-book-and-graphic-novel-illustrations/about-2.webp",
         alt: "Detailed graphic novel artwork featuring sequential visual storytelling",
       },
     },
@@ -169,7 +169,7 @@ export const comicBookGraphicNovelIllustrations = {
     background: "/images/service/ready-work.webp",
 
     image: {
-      src: "/images/service/comic-book-and-graphic-novel-illustrations/launch.webp",
+      src: "/images/service/illustration-digital-art/launch.webp",
       alt: "Collection of professionally illustrated comic books and graphic novel artwork",
     },
 
