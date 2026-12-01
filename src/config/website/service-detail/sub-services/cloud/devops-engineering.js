@@ -27,11 +27,11 @@ export const devopsEngineering = {
     "description": "Effective software delivery requires coordination between development, testing, infrastructure, and operations. Our DevOps engineers help businesses identify bottlenecks in their release processes and establish workflows suited to their applications and teams. Whether you need continuous integration, automated deployment, containerized environments, or infrastructure managed through code, we develop solutions that emphasize repeatability and visibility. We incorporate appropriate testing stages, configuration management, and deployment checks to help teams identify issues earlier. By considering monitoring, rollback procedures, and documentation, we support a more manageable release lifecycle that enables developers and operations teams to collaborate with greater clarity and confidence.",
     "images": {
       "primary": {
-        "src": "/images/service/cloud/about-1.webp",
+        "src": "/images/service/cloud/devops-engineering/about-1.webp",
         "alt": "DevOps Engineering infrastructure planning and architecture"
       },
       "secondary": {
-        "src": "/images/service/cloud/about-2.webp",
+        "src": "/images/service/cloud/devops-engineering/about-2.webp",
         "alt": "DevOps Engineering engineering and operational workflows"
       }
     },

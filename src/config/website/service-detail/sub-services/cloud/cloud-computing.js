@@ -27,11 +27,11 @@ export const cloudComputing = {
     "description": "Cloud computing gives businesses access to flexible infrastructure without the need to manage every physical resource themselves. Our team helps you select suitable cloud services based on application architecture, workload patterns, security requirements, and operating budgets. Whether you are migrating from an existing hosting environment or building a new cloud application, we plan the necessary compute, storage, networking, and access controls. We also consider backup requirements, monitoring, and resource utilization to support operational visibility. By documenting infrastructure decisions and evaluating deployment readiness, we help your team maintain a clear understanding of how your cloud environment works and how it can evolve over time.",
     "images": {
       "primary": {
-        "src": "/images/service/cloud/about-1.webp",
+        "src": "/images/service/cloud/cloud-computing/about-1.webp",
         "alt": "Cloud Computing infrastructure planning and architecture"
       },
       "secondary": {
-        "src": "/images/service/cloud/about-2.webp",
+        "src": "/images/service/cloud/cloud-computing/about-2.webp",
         "alt": "Cloud Computing engineering and operational workflows"
       }
     },
