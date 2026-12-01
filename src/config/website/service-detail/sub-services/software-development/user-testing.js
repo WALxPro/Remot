@@ -27,11 +27,11 @@ export const userTesting = {
     "description": "Even technically sound software can be difficult to use when its interface does not match the expectations of its audience. Our user testing services help businesses understand how representative participants interact with digital products in realistic tasks. We define research questions, prepare scenarios, and observe where participants hesitate, encounter confusion, or need assistance. Depending on the project, testing may involve prototypes, existing websites, or working applications. We collect qualitative observations and relevant task measures while respecting participant privacy and consent. Findings are organized into practical recommendations, with limitations clearly identified so teams can make informed design decisions without overstating what a small study demonstrates.",
     "images": {
       "primary": {
-        "src": "/images/service/software-development/about-1.webp",
+        "src": "/images/service/software-development/user-testing/about-1.webp",
         "alt": "User Testing planning and technical design"
       },
       "secondary": {
-        "src": "/images/service/software-development/about-2.webp",
+        "src": "/images/service/software-development/user-testing/about-2.webp",
         "alt": "User Testing implementation and evaluation"
       }
     },

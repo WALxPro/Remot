@@ -27,11 +27,11 @@ export const databases = {
     "description": "Data is central to many business applications, and its structure influences everything from everyday reporting to application performance. Our database development services begin with understanding the information your organization needs to store and how it will be accessed. We design appropriate schemas, relationships, and validation rules based on your workflows. Whether you need a new relational database, improvements to an existing data model, or support migrating information between systems, we consider consistency, access permissions, and recovery requirements. We also evaluate common queries and indexing needs to support efficient retrieval. Our goal is to create a maintainable data foundation that supports your software as requirements evolve.",
     "images": {
       "primary": {
-        "src": "/images/service/software-development/about-1.webp",
+        "src": "/images/service/software-development/databases/about-1.webp",
         "alt": "Databases planning and technical design"
       },
       "secondary": {
-        "src": "/images/service/software-development/about-2.webp",
+        "src": "/images/service/software-development/databases/about-2.webp",
         "alt": "Databases implementation and evaluation"
       }
     },

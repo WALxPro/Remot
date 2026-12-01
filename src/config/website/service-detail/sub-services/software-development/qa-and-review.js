@@ -27,11 +27,11 @@ export const qaReview = {
     "description": "Software quality depends on more than whether an application launches successfully. Features must behave as expected, changes should not break existing workflows, and defects need to be communicated clearly. Our QA and review services help teams evaluate software against defined requirements using structured test cases and reproducible issue reports. We review critical user journeys, edge cases, and relevant technical implementation details within the agreed scope. Where appropriate, we develop regression checks and automated tests to support repeated evaluation. Our findings distinguish confirmed defects from improvement suggestions, helping your team prioritize fixes based on impact. Testing reduces uncertainty but does not guarantee that software is free of every defect.",
     "images": {
       "primary": {
-        "src": "/images/service/software-development/about-1.webp",
+        "src": "/images/service/software-development/qa-and-review/about-1.webp",
         "alt": "QA & Review planning and technical design"
       },
       "secondary": {
-        "src": "/images/service/software-development/about-2.webp",
+        "src": "/images/service/software-development/qa-and-review/about-2.webp",
         "alt": "QA & Review implementation and evaluation"
       }
     },

@@ -27,11 +27,11 @@ export const fullStackWebApps = {
     "description": "A successful web application needs more than an attractive interface. It requires well-organized backend logic, dependable data access, and a user experience that makes complex tasks feel straightforward. We develop full stack applications around your business workflows, designing the frontend and backend together so that features operate consistently. From customer portals and internal dashboards to subscription platforms and custom business tools, we define the appropriate architecture for each project. We consider authentication, permissions, responsive layouts, and error handling throughout development. Our collaborative process keeps the focus on useful features and maintainable implementation rather than unnecessary complexity.",
     "images": {
       "primary": {
-        "src": "/images/service/software-development/about-1.webp",
+        "src": "/images/service/software-development/full-stack-web-apps/about-1.webp",
         "alt": "Full Stack Web Apps planning and technical design"
       },
       "secondary": {
-        "src": "/images/service/software-development/about-2.webp",
+        "src": "/images/service/software-development/full-stack-web-apps/about-2.webp",
         "alt": "Full Stack Web Apps implementation and evaluation"
       }
     },

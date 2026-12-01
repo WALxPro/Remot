@@ -27,11 +27,11 @@ export const apisIntegrations = {
     "description": "Disconnected applications often lead to duplicate work and inconsistent information. Our API and integration services help businesses establish clear connections between software platforms while respecting their technical requirements and access controls. We define data contracts, authentication methods, and expected behavior before implementation. Whether you need a custom API for your own application or an integration with an existing third-party service, we consider data validation, rate limits, error handling, and maintainability. We also plan how systems should respond when a connection is unavailable or information cannot be processed. Our approach focuses on dependable communication and clear documentation for future development.",
     "images": {
       "primary": {
-        "src": "/images/service/software-development/about-1.webp",
+        "src": "/images/service/software-development/apis-and-integrations/about-2.webp",
         "alt": "APIs & Integrations planning and technical design"
       },
       "secondary": {
-        "src": "/images/service/software-development/about-2.webp",
+        "src": "/images/service/software-development/apis-and-integrations/about-1.webp",
         "alt": "APIs & Integrations implementation and evaluation"
       }
     },

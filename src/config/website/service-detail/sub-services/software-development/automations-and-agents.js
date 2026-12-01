@@ -27,11 +27,11 @@ export const automationsAgents = {
     "description": "Repetitive tasks can consume valuable time and introduce inconsistencies across business operations. Our automation and agent development services help identify suitable workflows and turn them into structured digital processes. We map existing tasks, define triggers and actions, and connect compatible tools to reduce unnecessary manual steps. Where AI agents are appropriate, we design clear task boundaries, approved information sources, and human review checkpoints for consequential actions. We also account for exceptions, permissions, and monitoring so that workflows remain understandable and manageable. Whether you need routine reporting automation or an assistant that supports internal operations, we tailor the implementation to your needs.",
     "images": {
       "primary": {
-        "src": "/images/service/software-development/about-1.webp",
+        "src": "/images/service/software-development/automations-and-agents/about-1.webp",
         "alt": "Automations & Agents planning and technical design"
       },
       "secondary": {
-        "src": "/images/service/software-development/about-2.webp",
+        "src": "/images/service/software-development/automations-and-agents/about-2.webp",
         "alt": "Automations & Agents implementation and evaluation"
       }
     },
