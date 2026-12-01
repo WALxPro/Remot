@@ -1,4 +1,4 @@
-import { AdminQueryProvider } from "@/components/providers/AdminQueryProvider";
+import { AdminQueryProvider } from "@/components/admin/providers/AdminQueryProvider";
 
 export default function AdminRootLayout({ children }) {
   return (

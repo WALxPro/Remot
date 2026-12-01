@@ -11,7 +11,6 @@ import {
   HiOutlineEyeOff,
 } from "react-icons/hi";
 
-import { Button } from "@/components/ui/Button";
 
 import {
   AdminField,
@@ -20,6 +19,7 @@ import {
 
 import { useAuth } from "@/hooks/useAuth";
 import { loginSchema } from "@/server/modules/auth/auth.schema";
+import { Button } from "@/components/shared-ui/Button";
 
 export function AdminLoginForm() {
   const [showPassword, setShowPassword] = useState(false);

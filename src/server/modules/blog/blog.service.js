@@ -3,7 +3,7 @@ import { z } from "zod";
 import sanitizeHtml from "sanitize-html";
 
 import * as blogRepository from "./blog.repository";
-
+import { generateBlogSlug } from "@/utils/generateBlogSlug"
 import { sanitizeBlogContent } from "@/server/utils/sanitizeBlogContent";
 
 import {
@@ -65,22 +65,12 @@ function sanitizeContent(content) {
   return sanitized;
 }
 
-// GENERATE SLUG
 function generateSlug(title) {
-  const slug = title
-    .normalize("NFKD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .toLowerCase()
-    .trim()
-    .replace(/[^a-z0-9\s-]/g, "")
-    .replace(/[\s-]+/g, "-")
-    .slice(0, 255)
-    .replace(/^-+|-+$/g, "");
-
-  return blogSlugSchema.parse(slug || "blog");
+  return blogSlugSchema.parse(
+    generateBlogSlug(title) || "blog"
+  );
 }
 
-// GENERATE UNIQUE SLUG
 async function generateUniqueSlug(title, currentSlug = null) {
   const baseSlug = generateSlug(title);
 
@@ -118,26 +108,22 @@ export async function createBlog(data) {
   });
 }
 
-// READ ALL BLOGS
 export async function getBlogs(query = {}) {
   const validatedQuery = paginationSchema.parse(query);
 
   return blogRepository.findAllBlogs(validatedQuery);
 }
 
-// READ BLOG BY SLUG
 export async function getBlogBySlug(slug) {
   const validatedSlug = blogSlugSchema.parse(slug);
 
   return blogRepository.findBlogBySlug(validatedSlug);
 }
 
-// READ PUBLISHED BLOGS
 export async function getPublishedBlogs() {
   return blogRepository.findPublishedBlogs();
 }
 
-// READ PUBLISHED BLOG BY SLUG
 export async function getPublishedBlogBySlug(slug) {
   const result = blogSlugSchema.safeParse(slug);
 
@@ -159,7 +145,6 @@ export async function getPublishedBlogBySlug(slug) {
   };
 }
 
-// READ RELATED PUBLISHED BLOGS
 export async function getRelatedPublishedBlogs(category, slug) {
   return blogRepository.findRelatedPublishedBlogs(
     category,
@@ -167,12 +152,10 @@ export async function getRelatedPublishedBlogs(category, slug) {
   );
 }
 
-// READ SITEMAP ENTRIES
 export async function getPublishedBlogSitemapEntries() {
   return blogRepository.findPublishedBlogSitemapEntries();
 }
 
-// UPDATE BLOG BY SLUG
 export async function updateBlogBySlug(slug, data) {
   const validatedSlug = blogSlugSchema.parse(slug);
   const updates = updateBlogSchema.parse(data);

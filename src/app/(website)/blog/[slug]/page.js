@@ -1,7 +1,7 @@
 import { notFound } from "next/navigation";
 
-import { BlogDetailHero } from "@/components/sections/blog/BlogDetailHero";
-import { BlogContent } from "@/components/sections/blog/BlogContent";
+import { BlogDetailHero } from "@/components/website/sections/blog/BlogDetailHero";
+import { BlogContent } from "@/components/website/sections/blog/BlogContent";
 
 import { getPublishedBlogBySlug } from "@/server/modules/blog/blog.service";
 

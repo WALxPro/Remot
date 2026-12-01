@@ -6,7 +6,7 @@ import { BlogTable } from "./BlogTable";
 import { Pagination } from "../ui/Pagination";
 import { DeleteBlogModal } from "./DeleteBlogModal";
 import { PageHeader } from "@/components/admin/ui/PageHeader";
-import { useBlogMutations, useBlogsQuery } from "@/hooks/useBlogQueries";
+import { useBlogMutations, useBlogsQuery } from "@/hooks/useBlog";
 
 
 export function BlogList() {

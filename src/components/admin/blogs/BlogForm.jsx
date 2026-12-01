@@ -10,11 +10,11 @@ import { BlogEditor } from "./BlogEditor";
 import { BlogSEO } from "./BlogSEO";
 import { BlogFeaturedImage } from "./BlogFeaturedImage";
 import { BlogPublish } from "./BlogPublish";
-import { generateBlogSlug } from "@/utils/blogs";
+import { generateBlogSlug } from "@/utils/generateBlogSlug";
 import { blogFormSchema } from "@/lib/validation/blog";
 import { uploadBlogImage } from "@/lib/api/upload";
 import { applyApiFieldErrors } from "@/lib/api/form-errors";
-import { useBlogMutations } from "@/hooks/useBlogQueries";
+import { useBlogMutations } from "@/hooks/useBlog";
 
 const INITIAL_FORM_DATA = {
   title: "",

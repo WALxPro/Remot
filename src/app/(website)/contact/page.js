@@ -1,8 +1,8 @@
-import ContactHero from "@/components/sections/contact/ContactHero";
-import { ContactSection } from "@/components/shared/ContactSection";
-import { FaqSection } from "@/components/shared/FaqSection";
-import { NewsletterSection } from "@/components/shared/NewsletterSection";
-import { StudioBanner } from "@/components/shared/StudioBanner";
+import ContactHero from "@/components/website/sections/contact/ContactHero";
+import { ContactSection } from "@/components/website/shared/ContactSection";
+import { FaqSection } from "@/components/website/shared/FaqSection";
+import { NewsletterSection } from "@/components/website/shared/NewsletterSection";
+import { StudioBanner } from "@/components/website/shared/StudioBanner";
 
 export default function ContactPage() {
   return (

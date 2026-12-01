@@ -1,12 +1,12 @@
-import { HowWeWork } from "@/components/sections/service/HowWeWork";
-import { OurServices } from "@/components/sections/service/OurServices";
-import { ServiceHero } from "@/components/sections/service/ServiceHero";
-import { ServicesShowcase } from "@/components/sections/service/ServicesShowcase";
-import { ContactSection } from "@/components/shared/ContactSection";
-import { FaqSection } from "@/components/shared/FaqSection";
-import { HeroWithForm } from "@/components/shared/HeroWithForm";
-import { NewsletterSection } from "@/components/shared/NewsletterSection";
-import { StudioBanner } from "@/components/shared/StudioBanner";
+import { HowWeWork } from "@/components/website/sections/service/HowWeWork";
+import { OurServices } from "@/components/website/sections/service/OurServices";
+import { ServiceHero } from "@/components/website/sections/service/ServiceHero";
+import { ServicesShowcase } from "@/components/website/sections/service/ServicesShowcase";
+import { ContactSection } from "@/components/website/shared/ContactSection";
+import { FaqSection } from "@/components/website/shared/FaqSection";
+import { HeroWithForm } from "@/components/website/shared/HeroWithForm";
+import { NewsletterSection } from "@/components/website/shared/NewsletterSection";
+import { StudioBanner } from "@/components/website/shared/StudioBanner";
 
 export default function ServicesPage() {
   return (

@@ -1,5 +1,5 @@
-import { BlogArticles } from "@/components/sections/blog/BlogArticles";
-import { BlogHero } from "@/components/sections/blog/BlogHero";
+import { BlogArticles } from "@/components/website/sections/blog/BlogArticles";
+import { BlogHero } from "@/components/website/sections/blog/BlogHero";
 
 import { getPublishedBlogs } from "@/server/modules/blog/blog.service";
 

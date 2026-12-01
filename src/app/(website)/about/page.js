@@ -1,11 +1,11 @@
-import AboutHero from "@/components/sections/about/AboutHero";
-import AboutUs from "@/components/sections/about/AboutUs";
-import MissionVision from "@/components/sections/about/MissionVision";
-import OurJourney from "@/components/sections/about/OurJourney";
-import { ContactSection } from "@/components/shared/ContactSection";
-import { FaqSection } from "@/components/shared/FaqSection";
-import { NewsletterSection } from "@/components/shared/NewsletterSection";
-import { StudioBanner } from "@/components/shared/StudioBanner";
+import AboutHero from "@/components/website/sections/about/AboutHero";
+import AboutUs from "@/components/website/sections/about/AboutUs";
+import MissionVision from "@/components/website/sections/about/MissionVision";
+import OurJourney from "@/components/website/sections/about/OurJourney";
+import { ContactSection } from "@/components/website/shared/ContactSection";
+import { FaqSection } from "@/components/website/shared/FaqSection";
+import { NewsletterSection } from "@/components/website/shared/NewsletterSection";
+import { StudioBanner } from "@/components/website/shared/StudioBanner";
 
 export default function AboutPage() {
   return (

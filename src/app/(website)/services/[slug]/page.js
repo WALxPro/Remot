@@ -4,9 +4,9 @@ import { notFound } from "next/navigation";
 import {
   getServiceBySlug,
   getServiceSlugs,
-} from "@/config/service-detail";
+} from "@/config/website/service-detail";
 
-import { ServiceDetailPage } from "@/components/sections/service-detail/ServiceDetailPage";
+import { ServiceDetailPage } from "@/components/website/sections/service-detail/ServiceDetailPage";
 
 export function generateStaticParams() {
   return getServiceSlugs().map((slug) => ({ slug }));
