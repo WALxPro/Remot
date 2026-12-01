@@ -37,7 +37,7 @@ export const comicBookGraphicNovelIllustrations = {
       },
 
       secondary: {
-        src: "/images/service/illustration-digital-art/comic-book-and-graphic-novel-illustrations/about-2.webp",
+        src: "/images/service/illustration-digital-art/comic-book-and-graphic-novel-illustrations/about-2-comic.webp",
         alt: "Detailed graphic novel artwork featuring sequential visual storytelling",
       },
     },

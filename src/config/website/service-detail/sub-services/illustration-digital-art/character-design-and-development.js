@@ -37,7 +37,7 @@ export const characterDesignDevelopment = {
       },
 
       secondary: {
-        src: "/images/service/illustration-digital-art/character-design-and-development/about-2.webp",
+        src: "/images/service/illustration-digital-art/character-design-and-development/about-2-character.webp",
         alt: "Digital character development featuring expressions and poses",
       },
     },

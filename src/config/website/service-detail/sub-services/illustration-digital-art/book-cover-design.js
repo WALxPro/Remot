@@ -32,12 +32,12 @@ export const bookCoverDesign = {
 
     images: {
       primary: {
-        src: "/images/service/illustration-digital-art/book-cover-design/about-1.webp",
+        src: "/images/service/illustration-digital-art/book-cover-design/about-1-book.webp",
         alt: "Professional book cover designs featuring creative artwork and typography",
       },
 
       secondary: {
-        src: "/images/service/illustration-digital-art/book-cover-design/about-2.webp",
+        src: "/images/service/illustration-digital-art/book-cover-design/about-2-book.webp",
         alt: "Custom book cover designs displayed on printed book mockups",
       },
     },

@@ -32,12 +32,12 @@ export const characterRiggingAnimation = {
 
     images: {
       primary: {
-        src: "/images/service/2d-3d-animation/character-rigging-and-animation/about-1.webp",
+        src: "/images/service/2d-3d-animation/character-rigging-and-animation/about-1-rigging.webp",
         alt: "Professional 3D character rigging featuring skeletal structures and animation controls",
       },
 
       secondary: {
-        src: "/images/service/2d-3d-animation/character-rigging-and-animation/about-2.webp",
+        src: "/images/service/2d-3d-animation/character-rigging-and-animation/about-2-rigging.webp",
         alt: "Digital character animation featuring facial expressions and body movement",
       },
     },
