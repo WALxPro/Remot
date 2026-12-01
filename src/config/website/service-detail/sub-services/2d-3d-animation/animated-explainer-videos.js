@@ -173,7 +173,7 @@ export const animatedExplainerVideos = {
     background: "/images/service/ready-work.webp",
 
     image: {
-      src: "/images/service/animated-explainer-videos/launch.webp",
+      src: "/images/service/2d-3d-animation/launch.webp",
       alt: "Professional animated explainer video showcasing creative business storytelling and animated characters",
     },
 

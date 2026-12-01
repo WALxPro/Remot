@@ -173,7 +173,7 @@ export const logoAnimation = {
     background: "/images/service/ready-work.webp",
 
     image: {
-      src: "/images/service/logo-animation/launch.webp",
+      src: "/images/service/2d-3d-animation/launch.webp",
       alt: "Professional animated logo designs featuring creative motion and cinematic visual effects",
     },
 

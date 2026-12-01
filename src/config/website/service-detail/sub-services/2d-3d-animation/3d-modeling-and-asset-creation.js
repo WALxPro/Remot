@@ -173,7 +173,7 @@ export const modeling3DAssetCreation = {
     background: "/images/service/ready-work.webp",
 
     image: {
-      src: "/images/service/3d-modeling-and-asset-creation/launch.webp",
+      src: "/images/service/2d-3d-animation/launch.webp",
       alt: "Collection of professional 3D models, textured objects, and digital game assets",
     },
 

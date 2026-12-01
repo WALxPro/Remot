@@ -32,12 +32,12 @@ export const characterAnimation2D = {
 
     images: {
       primary: {
-        src: "/images/service/2d-character-animation/about-1.webp",
+        src: "/images/service/2d-3d-animation/2d-character-animation/about-1.webp",
         alt: "Professional 2D character animation featuring expressive animated characters",
       },
 
       secondary: {
-        src: "/images/service/2d-character-animation/about-2.webp",
+        src: "/images/service/2d-3d-animation/2d-character-animation/about-2.webp",
         alt: "2D animation development featuring character poses and movement sequences",
       },
     },
@@ -169,7 +169,7 @@ export const characterAnimation2D = {
     background: "/images/service/ready-work.webp",
 
     image: {
-      src: "/images/service/2d-character-animation/launch.webp",
+      src: "/images/service/2d-3d-animation/launch.webp",
       alt: "Creative 2D character animation showcasing expressive poses and animated movements",
     },
 

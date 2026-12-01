@@ -32,12 +32,12 @@ export const characterRiggingAnimation = {
 
     images: {
       primary: {
-        src: "/images/service/character-rigging-and-animation/about-1.webp",
+        src: "/images/service/2d-3d-animation/character-rigging-and-animation/about-1.webp",
         alt: "Professional 3D character rigging featuring skeletal structures and animation controls",
       },
 
       secondary: {
-        src: "/images/service/character-rigging-and-animation/about-2.webp",
+        src: "/images/service/2d-3d-animation/character-rigging-and-animation/about-2.webp",
         alt: "Digital character animation featuring facial expressions and body movement",
       },
     },
@@ -169,7 +169,7 @@ export const characterRiggingAnimation = {
     background: "/images/service/ready-work.webp",
 
     image: {
-      src: "/images/service/character-rigging-and-animation/launch.webp",
+      src: "/images/service/2d-3d-animation/launch.webp",
       alt: "Professional character rigging and animation showcasing digital skeletons and expressive 3D characters",
     },
 

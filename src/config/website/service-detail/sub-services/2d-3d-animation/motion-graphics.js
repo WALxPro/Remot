@@ -172,7 +172,7 @@ export const motionGraphics = {
     background: "/images/service/ready-work.webp",
 
     image: {
-      src: "/images/service/motion-graphics/launch.webp",
+      src: "/images/service/2d-3d-animation/launch.webp",
       alt: "Professional motion graphics showcasing animated typography and dynamic visual compositions",
     },
 
