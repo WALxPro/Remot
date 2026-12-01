@@ -30,15 +30,19 @@ export const logoAnimation = {
     description:
       "Your logo represents your brand's personality, and animation can make that identity even more memorable. Our professional logo animation services combine creative design, motion graphics, and visual effects to transform static logos into engaging animated experiences. Whether you need a cinematic logo reveal, a minimal animated introduction, or a dynamic social media logo, we create animations tailored to your brand identity. From initial concepts to polished motion sequences, our team focuses on smooth transitions, visual consistency, and creative expression to help your brand stand out.",
 
-    images: {
+       images: {
       primary: {
-        src: "/images/service/logo-animation/about-1.webp",
-        alt: "Professional logo animation featuring creative motion effects",
+        src: "https://res.cloudinary.com/daterfw1n/video/upload/v1796139763/net_geo_ixqbwg.mp4",
+        alt: "Professional 2D and 3D animated character designs",
+        type: "video",
+        poster: "/images/service/2d-3d-animation/about-1.webp",
       },
 
       secondary: {
-        src: "/images/service/logo-animation/about-2.webp",
-        alt: "Animated brand logo featuring dynamic visual transitions",
+        src: "https://res.cloudinary.com/daterfw1n/video/upload/v1796139763/net_geo_ixqbwg.mp4",
+        alt: "Creative 3D animation and digital motion graphics",
+        type: "video",
+        poster: "/images/service/2d-3d-animation/about-2.webp",
       },
     },
 
