@@ -27,11 +27,11 @@ export const aiMobileApps = {
     "description": "Mobile users expect convenient experiences that work reliably across different devices and network conditions. Our team develops AI-powered mobile applications with a focus on usability, performance, and appropriate data handling. Whether you need a conversational assistant, image recognition, personalized recommendations, or intelligent search, we assess whether on-device processing or cloud-based AI is better suited to the feature. We design clear interactions, manage permissions responsibly, and consider battery usage, connectivity, and response times. Through prototyping and testing, we refine the experience so that intelligent features support real user needs rather than complicating the application.",
     "images": {
       "primary": {
-        "src": "/images/service/ai-development/about-1.webp",
+        "src": "/images/service/ai-development/ai-mobile-apps/about-1.webp",
         "alt": "AI Mobile Apps planning and solution design"
       },
       "secondary": {
-        "src": "/images/service/ai-development/about-2.webp",
+        "src": "/images/service/ai-development/ai-mobile-apps/about-2.webp",
         "alt": "AI Mobile Apps implementation and evaluation"
       }
     },
@@ -144,7 +144,7 @@ export const aiMobileApps = {
     ],
     "background": "/images/service/ready-work.webp",
     "image": {
-      "src": "/images/service/ai-development/launch.webp",
+      "src": "/images/service/ai-development/launch-ai.webp",
       "alt": "AI Mobile Apps solutions and project outcomes"
     },
     "cta": {

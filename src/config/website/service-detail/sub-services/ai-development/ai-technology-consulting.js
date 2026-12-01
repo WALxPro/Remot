@@ -27,11 +27,11 @@ export const aiTechnologyConsulting = {
     "description": "Adopting AI involves more than selecting a model or purchasing a new tool. Our consultants work with your team to understand business objectives, existing systems, data readiness, and the people who will use the technology. We evaluate potential use cases according to feasibility, expected value, implementation effort, and risk. From comparing technology options to planning a proof of concept, we help establish realistic requirements and measurable success criteria. We also consider privacy, governance, operating costs, and maintenance responsibilities. Our approach gives your organization a clearer understanding of where AI can be useful and what it takes to implement it responsibly.",
     "images": {
       "primary": {
-        "src": "/images/service/ai-development/about-1.webp",
+        "src": "/images/service/ai-development/ai-technology-consulting/about-1.webp",
         "alt": "AI Technology Consulting planning and solution design"
       },
       "secondary": {
-        "src": "/images/service/ai-development/about-2.webp",
+        "src": "/images/service/ai-development/ai-technology-consulting/about-2.webp",
         "alt": "AI Technology Consulting implementation and evaluation"
       }
     },
@@ -144,7 +144,7 @@ export const aiTechnologyConsulting = {
     ],
     "background": "/images/service/ready-work.webp",
     "image": {
-      "src": "/images/service/ai-development/launch.webp",
+      "src": "/images/service/ai-development/launch-ai.webp",
       "alt": "AI Technology Consulting solutions and project outcomes"
     },
     "cta": {

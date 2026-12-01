@@ -27,11 +27,11 @@ export const aiWebsitesSoftware = {
     "description": "A useful AI application starts with a clear understanding of the problem it needs to solve. Our developers design web platforms and software that combine conventional application logic with appropriate AI capabilities. From conversational interfaces and semantic search to document processing and personalized recommendations, we create features that complement your existing processes. We consider data access, response quality, latency, and operating costs throughout development. Each solution is evaluated against realistic use cases and includes appropriate fallback behavior. Our goal is to create software that is intuitive, dependable, and practical for your business to maintain as your needs evolve.",
     "images": {
       "primary": {
-        "src": "/images/service/ai-development/about-1.webp",
+        "src": "/images/service/ai-development/ai-websites-and-software/about-1.webp",
         "alt": "AI Websites & Software planning and solution design"
       },
       "secondary": {
-        "src": "/images/service/ai-development/about-2.webp",
+        "src": "/images/service/ai-development/ai-websites-and-software/about-2.webp",
         "alt": "AI Websites & Software implementation and evaluation"
       }
     },
@@ -144,7 +144,7 @@ export const aiWebsitesSoftware = {
     ],
     "background": "/images/service/ready-work.webp",
     "image": {
-      "src": "/images/service/ai-development/launch.webp",
+      "src": "/images/service/ai-development/launch-ai.webp",
       "alt": "AI Websites & Software solutions and project outcomes"
     },
     "cta": {

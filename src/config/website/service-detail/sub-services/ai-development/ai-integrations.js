@@ -27,11 +27,11 @@ export const aiIntegrations = {
     "description": "Introducing AI into an established system requires careful consideration of existing architecture, data access, and operational requirements. Our integration specialists review your applications and identify where intelligent capabilities can add meaningful value. We connect suitable AI services through structured interfaces, configure authentication and access controls, and design reliable data flows. Whether you need a model connected to a CRM, a knowledge base, or an internal business platform, we consider usage costs, error handling, and output validation. We also document dependencies and monitoring needs so your team can understand and maintain the integration over time.",
     "images": {
       "primary": {
-        "src": "/images/service/ai-development/about-1.webp",
+        "src": "/images/service/ai-development/ai-integrations/about-1.webp",
         "alt": "AI Integrations planning and solution design"
       },
       "secondary": {
-        "src": "/images/service/ai-development/about-2.webp",
+        "src": "/images/service/ai-development/ai-integrations/about-2.webp",
         "alt": "AI Integrations implementation and evaluation"
       }
     },
@@ -144,7 +144,7 @@ export const aiIntegrations = {
     ],
     "background": "/images/service/ready-work.webp",
     "image": {
-      "src": "/images/service/ai-development/launch.webp",
+      "src": "/images/service/ai-development/launch-ai.webp",
       "alt": "AI Integrations solutions and project outcomes"
     },
     "cta": {

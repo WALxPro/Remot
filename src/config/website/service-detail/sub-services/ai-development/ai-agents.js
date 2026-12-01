@@ -27,11 +27,11 @@ export const aiAgents = {
     "description": "AI agents can combine language models with tools and structured workflows to assist with multi-step tasks. Our developers begin by defining the agent’s purpose, permitted actions, and expected outcomes. We design appropriate tool connections, information retrieval, and state management to support the intended workflow. Important actions can be routed through approval checkpoints, and uncertain results can be escalated to people. We evaluate agents against realistic scenarios, including failures, ambiguous requests, and unexpected inputs. With logging, monitoring, and clearly defined permissions, we aim to develop agents that are useful within their intended scope and manageable in everyday operations.",
     "images": {
       "primary": {
-        "src": "/images/service/ai-development/about-1.webp",
+        "src": "/images/service/ai-development/ai-agents/about-1.webp",
         "alt": "AI Agents planning and solution design"
       },
       "secondary": {
-        "src": "/images/service/ai-development/about-2.webp",
+        "src": "/images/service/ai-development/ai-agents/about-2.webp",
         "alt": "AI Agents implementation and evaluation"
       }
     },
@@ -144,7 +144,7 @@ export const aiAgents = {
     ],
     "background": "/images/service/ready-work.webp",
     "image": {
-      "src": "/images/service/ai-development/launch.webp",
+      "src": "/images/service/ai-development/launch-ai.webp",
       "alt": "AI Agents solutions and project outcomes"
     },
     "cta": {
