@@ -32,12 +32,12 @@ export const childrensBookIllustrations = {
 
     images: {
       primary: {
-        src: "/images/service/children-s-book-illustrations/about-1.webp",
+        src: "/images/service/illustration-digital-art/children-s-book-illustrations/about-1.webp",
         alt: "Colorful children's book illustration featuring imaginative characters",
       },
 
       secondary: {
-        src: "/images/service/children-s-book-illustrations/about-2.webp",
+        src: "/images/service/illustration-digital-art/children-s-book-illustrations/about-2.webp",
         alt: "Beautifully illustrated children's storybook with magical environments",
       },
     },
@@ -169,7 +169,7 @@ export const childrensBookIllustrations = {
     background: "/images/service/ready-work.webp",
 
     image: {
-      src: "/images/service/children-s-book-illustrations/launch.webp",
+      src: "/images/service/illustration-digital-art/launch.webp",
       alt: "Illustrated children's storybooks featuring colorful characters and imaginative storytelling",
     },
 
