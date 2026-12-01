@@ -1,4 +1,3 @@
-
 export const motionGraphics = {
   slug: "motion-graphics",
 
@@ -32,13 +31,17 @@ export const motionGraphics = {
 
     images: {
       primary: {
-        src: "/images/service/motion-graphics/about-1.webp",
-        alt: "Professional motion graphics featuring dynamic shapes and animated typography",
+        src: "https://res.cloudinary.com/daterfw1n/video/upload/v1796064576/race_enqmww.mp4",
+        alt: "Professional 2D and 3D animated character designs",
+        type: "video",
+        poster: "/images/service/2d-3d-animation/about-1.webp",
       },
 
       secondary: {
-        src: "/images/service/motion-graphics/about-2.webp",
-        alt: "Creative motion graphics featuring animated visual effects and geometric elements",
+        src: "https://res.cloudinary.com/daterfw1n/video/upload/v1796139683/Comp_1_t3mzrw.mp4",
+        alt: "Creative 3D animation and digital motion graphics",
+        type: "video",
+        poster: "/images/service/2d-3d-animation/about-2.webp",
       },
     },
 

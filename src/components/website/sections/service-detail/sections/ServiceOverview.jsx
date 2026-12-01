@@ -43,10 +43,10 @@ function OverviewImage({ image, className = "", sizes }) {
 
 function OverviewHeading({ title, image }) {
   return (
-    <div className="flex min-w-0 flex-col gap-6 md:gap-8">
-      <h2 className="font-sans text-[clamp(28px,3vw,48px)] font-normal uppercase leading-[1.12] tracking-tight text-foreground lg:text-[60px]">
-        {title}
-      </h2>
+    <div className="flex min-w-0 flex-col gap-6 md:gap-6">
+<h2 className="font-sans text-[clamp(24px,2.2vw,35px)] font-normal uppercase leading-[1.12] tracking-tight text-foreground lg:text-[52px]">
+  {title}
+</h2>
 
       <OverviewImage
         image={image}
@@ -93,7 +93,7 @@ export function ServiceOverview({
 
   return (
     <section className="w-full bg-transparent px-5 py-12 md:px-8 md:py-16 lg:py-24">
-      <div className="mx-auto grid max-w-7xl grid-cols-1 items-start gap-10 md:grid-cols-2 md:gap-12 lg:gap-0">
+      <div className="mx-auto grid max-w-7xl grid-cols-1 items-start gap-10 md:grid-cols-2 md:gap-12 lg:gap-2">
         <OverviewHeading title={title} image={images?.primary} />
 
         <OverviewContent
