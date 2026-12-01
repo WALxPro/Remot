@@ -1,4 +1,3 @@
-
 export const modeling3DAssetCreation = {
   slug: "3d-modeling-and-asset-creation",
 
@@ -30,19 +29,15 @@ export const modeling3DAssetCreation = {
     description:
       "High-quality 3D models are essential for creating immersive and visually engaging digital experiences. Our professional 3D modeling artists combine creative expertise and modern modeling techniques to develop detailed assets tailored to your project. Whether you need realistic product models, stylized game characters, or immersive digital environments, we create assets that balance visual quality and technical performance. From initial concepts to detailed modeling, texturing, and rendering, our team focuses on accuracy, consistency, and attention to detail. Let us transform your ideas into professionally crafted 3D assets.",
 
-     images: {
+    images: {
       primary: {
-        src: "https://res.cloudinary.com/daterfw1n/video/upload/v1796139898/mid_rygt6p.mp4",
-        alt: "Professional 2D and 3D animated character designs",
-        type: "video",
-        poster: "/images/service/2d-3d-animation/about-1.webp",
+        src: "/images/service/2d-3d-animation/3d-modeling-and-asset-creation/about-1.webp",
+        alt: "Professional 3D character rigging featuring skeletal structures and animation controls",
       },
 
       secondary: {
-        src: "https://res.cloudinary.com/daterfw1n/video/upload/v1796139898/mid_rygt6p.mp4",
-        alt: "Creative 3D animation and digital motion graphics",
-        type: "video",
-        poster: "/images/service/2d-3d-animation/about-2.webp",
+        src: "/images/service/2d-3d-animation/3d-modeling-and-asset-creation/about-2.webp",
+        alt: "Digital character animation featuring facial expressions and body movement",
       },
     },
 
