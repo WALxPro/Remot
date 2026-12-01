@@ -30,15 +30,19 @@ export const animatedExplainerVideos = {
     description:
       "Communicating complex information can be challenging, especially when your audience has limited time and attention. Our professional animated explainer video services help businesses simplify their messages through engaging visuals and creative storytelling. Whether you're introducing a new product, explaining a service, or educating your customers, we create animations tailored to your brand and objectives. From scriptwriting and storyboarding to animation and sound design, our team focuses on clarity, creativity, and visual consistency. Let us help you deliver your message through memorable animated videos that connect with your audience.",
 
-    images: {
+      images: {
       primary: {
-        src: "/images/service/animated-explainer-videos/about-1.webp",
-        alt: "Professional animated explainer video featuring creative characters and visual storytelling",
+        src: "https://res.cloudinary.com/daterfw1n/video/upload/v1790233891/explainer2_pvi3y3.mp4",
+        alt: "Professional 2D and 3D animated character designs",
+        type: "video",
+        poster: "/images/service/2d-3d-animation/about-1.webp",
       },
 
       secondary: {
-        src: "/images/service/animated-explainer-videos/about-2.webp",
-        alt: "Animated explainer video scenes showcasing business concepts and motion graphics",
+        src: "https://res.cloudinary.com/daterfw1n/video/upload/v1796139674/compress_quality_g1pcqx.mp4",
+        alt: "Creative 3D animation and digital motion graphics",
+        type: "video",
+        poster: "/images/service/2d-3d-animation/about-2.webp",
       },
     },
 
