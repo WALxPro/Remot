@@ -27,11 +27,11 @@ export const websiteCustomization = {
     "description": "An existing website often needs to evolve as products, campaigns, and customer expectations change. We review your current design, platform, and functionality before recommending targeted adjustments that fit your technical environment. Our team can refine page layouts, customize reusable components, improve navigation, and adapt forms or content presentation to support specific business needs. We consider responsive behavior, accessibility, and compatibility with existing features throughout the process. Whether you need a refreshed section or a more extensive set of modifications, we focus on maintaining a consistent visual identity and making changes that are practical to manage after delivery.",
     "images": {
       "primary": {
-        "src": "/images/service/website-maintenance/about-1.webp",
+        "src": "/images/service/website-maintenance/website-customization/about-1.webp",
         "alt": "Website Customization planning and technical assessment"
       },
       "secondary": {
-        "src": "/images/service/website-maintenance/about-2.webp",
+        "src": "/images/service/website-maintenance/website-customization/about-2.webp",
         "alt": "Website Customization implementation and validation"
       }
     },

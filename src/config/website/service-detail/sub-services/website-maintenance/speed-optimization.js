@@ -27,11 +27,11 @@ export const speedOptimization = {
     "description": "Website performance depends on a combination of hosting, frontend code, media assets, third-party scripts, and caching behavior. Our team evaluates representative pages using available performance measurements to identify improvements that are likely to make a meaningful difference. We review image formats, resource loading, JavaScript execution, and server response patterns while considering your platform and functional requirements. Changes are prioritized according to expected impact and validated against baseline measurements where practical. Rather than focusing only on a single test score, we aim to improve the experience visitors encounter while preserving essential design elements, tracking, and interactive features.",
     "images": {
       "primary": {
-        "src": "/images/service/website-maintenance/about-1.webp",
+        "src": "/images/service/website-maintenance/speed-optimization/about-1.webp",
         "alt": "Speed Optimization planning and technical assessment"
       },
       "secondary": {
-        "src": "/images/service/website-maintenance/about-2.webp",
+        "src": "/images/service/website-maintenance/speed-optimization/about-2.webp",
         "alt": "Speed Optimization implementation and validation"
       }
     },

@@ -27,11 +27,11 @@ export const bugFixes = {
     "description": "Technical issues can affect anything from a simple contact form to an essential checkout journey. Our developers begin by gathering reproducible examples, reviewing relevant logs, and inspecting the affected components to understand what is causing the problem. We assess dependencies and recent changes before implementing a targeted solution. Where possible, fixes are validated in a staging environment before release to reduce the risk of disrupting unrelated features. We also document the changes and any remaining limitations so your team understands the outcome. Our goal is to address the underlying issue rather than simply hide visible symptoms.",
     "images": {
       "primary": {
-        "src": "/images/service/website-maintenance/about-1.webp",
+        "src": "/images/service/website-maintenance/bug-fixes/about-1.webp",
         "alt": "Bug Fixes planning and technical assessment"
       },
       "secondary": {
-        "src": "/images/service/website-maintenance/about-2.webp",
+        "src": "/images/service/website-maintenance/bug-fixes/about-2.webp",
         "alt": "Bug Fixes implementation and validation"
       }
     },

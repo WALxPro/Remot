@@ -27,11 +27,11 @@ export const backupMigration = {
     "description": "Website migrations involve more than copying files from one server to another. Databases, media assets, configurations, domain records, and external integrations must be considered together to preserve expected functionality. We review your existing environment and destination requirements before preparing a migration plan and suitable backups. Our team checks restoration options, validates transferred content, and plans the cutover around agreed business requirements. We also consider redirects, certificates, and configuration differences that could affect visitors after the move. By documenting recovery steps and post-migration checks, we help your team understand the new environment and any follow-up actions required.",
     "images": {
       "primary": {
-        "src": "/images/service/website-maintenance/about-1.webp",
+        "src": "/images/service/website-maintenance/backup-and-migration/about-1.webp",
         "alt": "Backup & Migration planning and technical assessment"
       },
       "secondary": {
-        "src": "/images/service/website-maintenance/about-2.webp",
+        "src": "/images/service/website-maintenance/backup-and-migration/about-2.webp",
         "alt": "Backup & Migration implementation and validation"
       }
     },
