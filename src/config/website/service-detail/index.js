@@ -78,6 +78,7 @@ import { aiMobileApps } from "./sub-services/ai-development/ai-mobile-apps";
 import { aiIntegrations } from "./sub-services/ai-development/ai-integrations";
 import { aiAgents } from "./sub-services/ai-development/ai-agents";
 import { aiTechnologyConsulting } from "./sub-services/ai-development/ai-technology-consulting";
+import { kdpPublishingFormatting } from "./sub-services/book-design-publishing/kdp-publishing-formatting";
 
 const serviceDetails = {
   // Main Services
@@ -124,6 +125,7 @@ const serviceDetails = {
   [bookLayoutTypesetting.slug]: bookLayoutTypesetting,
   [childrensBookFormatting.slug]: childrensBookFormatting,
   [printReadyBookDesign.slug]: printReadyBookDesign,
+  [kdpPublishingFormatting.slug]: kdpPublishingFormatting,
 
   // Graphic Design & Branding Inner Services
   [logoDesign.slug]: logoDesign,

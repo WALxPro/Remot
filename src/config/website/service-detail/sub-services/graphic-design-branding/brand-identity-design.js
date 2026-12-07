@@ -27,11 +27,11 @@ export const brandIdentityDesign = {
     "description": "Effective design begins with a clear understanding of what your business represents and how your audience interacts with it. Our brand identity design services help new businesses, growing companies, and organizations undergoing a rebrand develop a cohesive visual system that expresses your values and connects every brand touchpoint. We explore your existing identity, preferred visual direction, and intended applications before creating design concepts tailored to your requirements. Every element, from typography and composition to color and visual hierarchy, is considered in relation to your objectives. Through collaborative feedback and careful refinement, we develop polished visual assets that feel consistent with your brand and are practical for everyday use.",
     "images": {
       "primary": {
-        "src": "/images/service/graphic-design-branding/about-1.webp",
+        "src": "/images/service/graphic-design-branding/brand-identity-design/about-1.webp",
         "alt": "Creative brand identity design design concepts"
       },
       "secondary": {
-        "src": "/images/service/graphic-design-branding/about-2.webp",
+        "src": "/images/service/graphic-design-branding/brand-identity-design/about-2.webp",
         "alt": "Professional brand identity design visual materials"
       }
     },

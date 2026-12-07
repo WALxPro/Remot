@@ -27,11 +27,11 @@ export const marketingAdvertisingDesigns = {
     "description": "Effective design begins with a clear understanding of what your business represents and how your audience interacts with it. Our marketing & advertising designs services help business owners, marketing teams, and campaign managers develop clear and persuasive campaign visuals that communicate your offer to the intended audience. We explore your existing identity, preferred visual direction, and intended applications before creating design concepts tailored to your requirements. Every element, from typography and composition to color and visual hierarchy, is considered in relation to your objectives. Through collaborative feedback and careful refinement, we develop polished visual assets that feel consistent with your brand and are practical for everyday use.",
     "images": {
       "primary": {
-        "src": "/images/service/graphic-design-branding/about-1.webp",
+        "src": "/images/service/graphic-design-branding/marketing-and-advertising-designs/about-1.webp",
         "alt": "Creative marketing & advertising designs design concepts"
       },
       "secondary": {
-        "src": "/images/service/graphic-design-branding/about-2.webp",
+        "src": "/images/service/graphic-design-branding/marketing-and-advertising-designs/about-2.webp",
         "alt": "Professional marketing & advertising designs visual materials"
       }
     },

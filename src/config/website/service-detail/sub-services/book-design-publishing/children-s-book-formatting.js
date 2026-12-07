@@ -169,7 +169,7 @@ export const childrensBookFormatting = {
     background: "/images/service/ready-work.webp",
 
     image: {
-      src: "/images/service/children-s-book-formatting/launch.webp",
+      src: "/images/service/book-design-publishing/launch.webp",
       alt: "Collection of professionally formatted children's picture books and illustrated publications",
     },
 

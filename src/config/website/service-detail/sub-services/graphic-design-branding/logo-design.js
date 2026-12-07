@@ -27,11 +27,11 @@ export const logoDesign = {
     "description": "Effective design begins with a clear understanding of what your business represents and how your audience interacts with it. Our logo design services help startups, established businesses, and independent professionals develop a distinctive mark that communicates your personality and remains recognizable across applications. We explore your existing identity, preferred visual direction, and intended applications before creating design concepts tailored to your requirements. Every element, from typography and composition to color and visual hierarchy, is considered in relation to your objectives. Through collaborative feedback and careful refinement, we develop polished visual assets that feel consistent with your brand and are practical for everyday use.",
     "images": {
       "primary": {
-        "src": "/images/service/graphic-design-branding/about-1.webp",
+        "src": "/images/service/graphic-design-branding/logo-design/about-1.webp",
         "alt": "Creative logo design design concepts"
       },
       "secondary": {
-        "src": "/images/service/graphic-design-branding/about-2.webp",
+        "src": "/images/service/graphic-design-branding/logo-design/about-2.webp",
         "alt": "Professional logo design visual materials"
       }
     },

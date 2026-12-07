@@ -27,11 +27,11 @@ export const socialMediaGraphics = {
     "description": "Effective design begins with a clear understanding of what your business represents and how your audience interacts with it. Our social media graphics services help businesses, content creators, and marketing teams develop a consistent and engaging social presence through platform-appropriate visual content. We explore your existing identity, preferred visual direction, and intended applications before creating design concepts tailored to your requirements. Every element, from typography and composition to color and visual hierarchy, is considered in relation to your objectives. Through collaborative feedback and careful refinement, we develop polished visual assets that feel consistent with your brand and are practical for everyday use.",
     "images": {
       "primary": {
-        "src": "/images/service/graphic-design-branding/about-1.webp",
+        "src": "/images/service/graphic-design-branding/social-media-graphics/about-1.webp",
         "alt": "Creative social media graphics design concepts"
       },
       "secondary": {
-        "src": "/images/service/graphic-design-branding/about-2.webp",
+        "src": "/images/service/graphic-design-branding/social-media-graphics/about-2.webp",
         "alt": "Professional social media graphics visual materials"
       }
     },

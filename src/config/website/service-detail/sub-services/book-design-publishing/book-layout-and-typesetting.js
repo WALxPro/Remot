@@ -32,12 +32,12 @@ export const bookLayoutTypesetting = {
 
     images: {
       primary: {
-        src: "/images/service/book-layout-and-typesetting/about-1.webp",
+        src: "/images/service/book-design-publishing/book-layout-and-typesetting/about-1.webp",
         alt: "Professional book interior layout featuring refined typography and balanced page compositions",
       },
 
       secondary: {
-        src: "/images/service/book-layout-and-typesetting/about-2.webp",
+        src: "/images/service/book-design-publishing/book-layout-and-typesetting/about-2.webp",
         alt: "Custom book typesetting featuring consistent formatting and editorial layouts",
       },
     },
@@ -169,7 +169,7 @@ export const bookLayoutTypesetting = {
     background: "/images/service/ready-work.webp",
 
     image: {
-      src: "/images/service/book-layout-and-typesetting/launch.webp",
+      src: "/images/service/book-design-publishing/launch.webp",
       alt: "Professionally formatted book interiors showcasing elegant typography and publication layouts",
     },
 

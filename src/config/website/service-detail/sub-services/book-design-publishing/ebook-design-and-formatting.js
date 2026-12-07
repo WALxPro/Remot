@@ -32,12 +32,12 @@ export const ebookDesignFormatting = {
 
     images: {
       primary: {
-        src: "/images/service/ebook-design-and-formatting/about-1.webp",
+        src: "/images/service/book-design-publishing/ebook-design-and-formatting/about-1.webp",
         alt: "Professionally designed ebook displayed on a digital reading device",
       },
 
       secondary: {
-        src: "/images/service/ebook-design-and-formatting/about-2.webp",
+        src: "/images/service/book-design-publishing/ebook-design-and-formatting/about-2.webp",
         alt: "Custom ebook layouts displayed across tablets and smartphones",
       },
     },
@@ -169,7 +169,7 @@ export const ebookDesignFormatting = {
     background: "/images/service/ready-work.webp",
 
     image: {
-      src: "/images/service/ebook-design-and-formatting/launch.webp",
+      src: "/images/service/book-design-publishing/launch.webp",
       alt: "Professionally formatted ebooks showcased across multiple digital reading devices",
     },
 

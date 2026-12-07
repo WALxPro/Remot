@@ -32,12 +32,12 @@ export const kdpPublishingFormatting = {
 
     images: {
       primary: {
-        src: "/images/service/kdp-publishing-formatting/about-1.webp",
+        src: "/images/service/book-design-publishing/kdp-publishing-formatting/about-1.webp",
         alt: "Professionally formatted Kindle ebook displayed on a digital reading device",
       },
 
       secondary: {
-        src: "/images/service/kdp-publishing-formatting/about-2.webp",
+        src: "/images/service/book-design-publishing/kdp-publishing-formatting/about-2.webp",
         alt: "Amazon KDP book formatting showcasing paperback and digital publication layouts",
       },
     },
@@ -169,7 +169,7 @@ export const kdpPublishingFormatting = {
     background: "/images/service/ready-work.webp",
 
     image: {
-      src: "/images/service/kdp-publishing-formatting/launch.webp",
+      src: "/images/service/book-design-publishing/launch.webp",
       alt: "Professionally formatted Kindle ebooks, paperbacks, and hardcover books prepared for Amazon KDP",
     },
 

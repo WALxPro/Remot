@@ -32,12 +32,12 @@ export const printReadyBookDesign = {
 
     images: {
       primary: {
-        src: "/images/service/print-ready-book-design/about-1.webp",
+        src: "/images/service/book-design-publishing/print-ready-book-design/about-1.webp",
         alt: "Professionally designed print-ready books featuring refined interior layouts",
       },
 
       secondary: {
-        src: "/images/service/print-ready-book-design/about-2.webp",
+        src: "/images/service/book-design-publishing/print-ready-book-design/about-2.webp",
         alt: "Book design files showcasing print specifications and professional formatting",
       },
     },
@@ -169,7 +169,7 @@ export const printReadyBookDesign = {
     background: "/images/service/ready-work.webp",
 
     image: {
-      src: "/images/service/print-ready-book-design/launch.webp",
+      src: "/images/service/book-design-publishing/launch.webp",
       alt: "Collection of professionally designed paperback and hardcover printed books",
     },
 

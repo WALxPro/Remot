@@ -27,11 +27,11 @@ export const businessCardsStationery = {
     "description": "Effective design begins with a clear understanding of what your business represents and how your audience interacts with it. Our business cards & stationery services help entrepreneurs, corporate teams, and independent professionals develop coordinated business essentials that communicate professionalism at every interaction. We explore your existing identity, preferred visual direction, and intended applications before creating design concepts tailored to your requirements. Every element, from typography and composition to color and visual hierarchy, is considered in relation to your objectives. Through collaborative feedback and careful refinement, we develop polished visual assets that feel consistent with your brand and are practical for everyday use.",
     "images": {
       "primary": {
-        "src": "/images/service/graphic-design-branding/about-1.webp",
+        "src": "/images/service/graphic-design-branding/business-cards-and-stationery/about-1.webp",
         "alt": "Creative business cards & stationery design concepts"
       },
       "secondary": {
-        "src": "/images/service/graphic-design-branding/about-2.webp",
+        "src": "/images/service/graphic-design-branding/business-cards-and-stationery/about-2.webp",
         "alt": "Professional business cards & stationery visual materials"
       }
     },
