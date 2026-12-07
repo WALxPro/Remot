@@ -27,11 +27,11 @@ export const businessWebsites = {
     "description": "A successful website begins with a clear understanding of its purpose and the people who will use it. Our business websites services help small businesses, established companies, and service providers present your expertise, build credibility, and turn visitor interest into meaningful enquiries. We organize your company information, service offerings, testimonials, and contact options around the questions your potential customers need answered. Our team brings together visual design, responsive development, and practical functionality to create a cohesive online experience. From the initial planning stage to final deployment, we pay attention to navigation, readability, loading efficiency, and visual consistency. We work collaboratively to refine the design and functionality based on your feedback, delivering a website that reflects your identity and supports your long-term digital goals.",
     "images": {
       "primary": {
-        "src": "/images/service/website-design-development/about-1.webp",
+        "src": "/images/service/website-design-development/business-websites/about-1.webp",
         "alt": "Business Websites interface design and development concepts"
       },
       "secondary": {
-        "src": "/images/service/website-design-development/about-2.webp",
+        "src": "/images/service/website-design-development/business-websites/about-2.webp",
         "alt": "Professional business websites project preview"
       }
     },

@@ -27,11 +27,11 @@ export const customWebsites = {
     "description": "A successful website begins with a clear understanding of its purpose and the people who will use it. Our custom websites services help businesses with specialized requirements and innovative ideas develop a website that fits your workflows rather than forcing them into a generic template. We define your functional requirements, user roles, content needs, and integration dependencies before developing a tailored solution. Our team brings together visual design, responsive development, and practical functionality to create a cohesive online experience. From the initial planning stage to final deployment, we pay attention to navigation, readability, loading efficiency, and visual consistency. We work collaboratively to refine the design and functionality based on your feedback, delivering a website that reflects your identity and supports your long-term digital goals.",
     "images": {
       "primary": {
-        "src": "/images/service/website-design-development/about-1.webp",
+        "src": "/images/service/website-design-development/custom-websites/about-1.webp",
         "alt": "Custom Websites interface design and development concepts"
       },
       "secondary": {
-        "src": "/images/service/website-design-development/about-2.webp",
+        "src": "/images/service/website-design-development/custom-websites/about-2.webp",
         "alt": "Professional custom websites project preview"
       }
     },

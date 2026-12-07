@@ -27,11 +27,11 @@ export const ecommerceDevelopment = {
     "description": "A successful website begins with a clear understanding of its purpose and the people who will use it. Our e-commerce development services help retailers, product brands, and online merchants make product discovery, purchasing, and store management straightforward. We plan product catalogs, collection navigation, product details, cart functionality, and checkout integrations around your merchandise and operational needs. Our team brings together visual design, responsive development, and practical functionality to create a cohesive online experience. From the initial planning stage to final deployment, we pay attention to navigation, readability, loading efficiency, and visual consistency. We work collaboratively to refine the design and functionality based on your feedback, delivering a website that reflects your identity and supports your long-term digital goals.",
     "images": {
       "primary": {
-        "src": "/images/service/website-design-development/about-1.webp",
+        "src": "/images/service/website-design-development/e-commerce-development/about-1.webp",
         "alt": "E-Commerce Development interface design and development concepts"
       },
       "secondary": {
-        "src": "/images/service/website-design-development/about-2.webp",
+        "src": "/images/service/website-design-development/e-commerce-development/about-2.webp",
         "alt": "Professional e-commerce development project preview"
       }
     },

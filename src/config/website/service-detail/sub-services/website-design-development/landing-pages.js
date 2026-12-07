@@ -27,11 +27,11 @@ export const landingPages = {
     "description": "A successful website begins with a clear understanding of its purpose and the people who will use it. Our landing pages services help marketing teams, startups, and businesses running targeted campaigns guide visitors toward a focused action through clear messaging and purposeful design. We align page structure, visual hierarchy, calls to action, and forms with your campaign offer and traffic source, minimizing unnecessary distractions. Our team brings together visual design, responsive development, and practical functionality to create a cohesive online experience. From the initial planning stage to final deployment, we pay attention to navigation, readability, loading efficiency, and visual consistency. We work collaboratively to refine the design and functionality based on your feedback, delivering a website that reflects your identity and supports your long-term digital goals.",
     "images": {
       "primary": {
-        "src": "/images/service/website-design-development/about-1.webp",
+        "src": "/images/service/website-design-development/landing-pages/about-1.webp",
         "alt": "Landing Pages interface design and development concepts"
       },
       "secondary": {
-        "src": "/images/service/website-design-development/about-2.webp",
+        "src": "/images/service/website-design-development/landing-pages/about-2.webp",
         "alt": "Professional landing pages project preview"
       }
     },

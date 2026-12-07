@@ -27,11 +27,11 @@ export const websiteDevelopment = {
     "description": "A successful website begins with a clear understanding of its purpose and the people who will use it. Our website development services help organizations and entrepreneurs build a reliable, responsive website that supports your everyday digital operations. We consider content structure, navigation, integrations, accessibility, and maintainability before choosing an appropriate development approach. Our team brings together visual design, responsive development, and practical functionality to create a cohesive online experience. From the initial planning stage to final deployment, we pay attention to navigation, readability, loading efficiency, and visual consistency. We work collaboratively to refine the design and functionality based on your feedback, delivering a website that reflects your identity and supports your long-term digital goals.",
     "images": {
       "primary": {
-        "src": "/images/service/website-design-development/about-1.webp",
+        "src": "/images/service/website-design-development/website-development/about-1.webp",
         "alt": "Website Development interface design and development concepts"
       },
       "secondary": {
-        "src": "/images/service/website-design-development/about-2.webp",
+        "src": "/images/service/website-design-development/website-development/about-2.webp",
         "alt": "Professional website development project preview"
       }
     },
