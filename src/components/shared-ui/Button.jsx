@@ -9,6 +9,9 @@ const VARIANTS = {
 
   white:
     "bg-foreground text-black hover:bg-brand-primary hover:text-foreground",
+
+  dark:
+    "bg-black text-white hover:bg-brand-primary",
 };
 
 export function Button({
@@ -23,12 +26,12 @@ export function Button({
 }) {
   const classes = twMerge(
     "inline-flex min-h-[66px] min-w-[220px] items-center justify-center rounded-[10px] px-4 text-base font-medium transition cursor-pointer",
+    "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-primary",
     VARIANTS[variant] || VARIANTS.primary,
     disabled && "cursor-not-allowed opacity-50",
     className
   );
 
-  // NAVIGATION LINK
   if (href && type !== "submit" && !disabled) {
     return (
       <Link
@@ -42,7 +45,6 @@ export function Button({
     );
   }
 
-  // NORMAL BUTTON / POPUP / FORM SUBMIT
   return (
     <button
       {...props}

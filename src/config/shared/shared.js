@@ -47,20 +47,24 @@ export const CONTACT = {
     "Tell us what you need, and we'll help you figure out the next step.",
   image: { src: SHARED_IMAGES.contact.image, alt: "Abstract pink 3D ribbon" },
   submitLabel: "Send",
-  successMessage: "Thank you! We will get back to you soon.",
   fields: [
     {
       name: "firstName",
       label: "First Name",
       type: "text",
       autoComplete: "given-name",
+      maxLength: 100,
+      required: true,
     },
-    { name: "email", label: "Email", type: "email", autoComplete: "email" },
-    { name: "phone", label: "Phone Number", type: "tel", autoComplete: "tel" },
+    { name: "email", label: "Email", type: "email", autoComplete: "email", maxLength: 254, required: true },
+    { name: "phone", label: "Phone Number", type: "tel", autoComplete: "tel", maxLength: 30, required: true },
     {
       name: "service",
       label: "Service",
       type: "select",
+      required: true,
+      placeholder: "Select a service",
+      defaultValue: "",
       options: [
         "Animation",
         "Video Editing",
@@ -70,7 +74,7 @@ export const CONTACT = {
         "Social Media",
       ],
     },
-    { name: "message", label: "Message", type: "textarea", fullWidth: true },
+    { name: "message", label: "Message", type: "textarea", maxLength: 2000, fullWidth: true, required: true },
   ],
 };
 

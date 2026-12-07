@@ -3,45 +3,52 @@
 
 import { FormField } from "@/components/website/ui/FormField";
 import { Button } from "@/components/shared-ui/Button";
-import { useContactForm } from "@/hooks/useContactForm";
+import { sendInquiryEmail } from "@/lib/email";
+import { useFormSubmit } from "@/hooks/useFormSubmit";
 
 export function ContactForm({
   fields,
   submitLabel,
-  successMessage,
 }) {
-  const { status, handleSubmit } = useContactForm();
-  const isSending = status === "sending";
+  const { status, isSubmitting, handleSubmit } =
+    useFormSubmit(sendInquiryEmail);
 
   return (
     <form
-      onSubmit={handleSubmit}
+      onSubmit={(event) => handleSubmit(event, "contact")}
       className="grid grid-cols-1 gap-5 bg-transparent sm:grid-cols-2"
     >
       {fields.map((field) => (
-        <div
+        <FormField
           key={field.name}
-          className={field.fullWidth ? "sm:col-span-2" : ""}
-        >
-          <FormField {...field} />
-        </div>
+          {...field}
+          disabled={isSubmitting || field.disabled}
+          fullWidth={undefined}
+          wrapperClassName={field.fullWidth ? "sm:col-span-2" : ""}
+        />
       ))}
 
       <div className="flex items-center justify-between gap-4 sm:col-span-2">
-        <p role="status" className="text-xs text-foreground">
-          {status === "success" && successMessage}
-          {status === "error" &&
-            "Something went wrong. Please try again."}
-        </p>
-
-        
         <Button
           type="submit"
           variant="white"
-          disabled={isSending}
+          disabled={isSubmitting}
         >
-          {isSending ? "Sending..." : submitLabel}
+          {isSubmitting ? "Sending..." : submitLabel}
         </Button>
+      </div>
+      <div className="sm:col-span-2">
+        <p role="status" aria-live="polite" aria-atomic="true">
+          {status === "sending" && "Sending your request..."}
+          {status === "success" &&
+            "Your request was accepted by the email service. This does not confirm inbox delivery."}
+        </p>
+        {status === "error" && (
+          <p role="alert">
+            We couldn’t submit your request. Your entries are still here. Please
+            try again.
+          </p>
+        )}
       </div>
     </form>
   );

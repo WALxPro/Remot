@@ -12,7 +12,6 @@ export function ContactSection() {
     image,
     fields,
     submitLabel,
-    successMessage,
   } = CONTACT;
 
   return (
@@ -29,7 +28,6 @@ export function ContactSection() {
         <ContactForm
           fields={fields}
           submitLabel={submitLabel}
-          successMessage={successMessage}
         />
 
         <div className="relative min-h-[240px] overflow-hidden rounded-[8px]">

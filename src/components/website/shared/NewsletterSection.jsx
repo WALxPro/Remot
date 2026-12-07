@@ -1,6 +1,12 @@
+
+"use client";
+
 import Image from "next/image";
 
 import { NEWSLETTER, SHARED_IMAGES } from "@/config/shared/shared";
+import { FormField } from "@/components/website/ui/FormField";
+import { useFormSubmit } from "@/hooks/useFormSubmit";
+import { sendNewsletterEmail } from "@/lib/email";
 
 const NewsletterHeading = ({ title }) => (
   <h2
@@ -24,76 +30,87 @@ const NewsletterHeading = ({ title }) => (
   </h2>
 );
 
-const NewsletterForm = ({ form }) => (
-  <form
-    className="
-      mt-8
-      flex w-full max-w-[950px]
-      items-center
-      rounded-full
-      bg-foreground
-      p-[5px]
-      sm:mt-12
-      sm:p-[8px]
-    "
-  >
-    <label htmlFor="newsletter-email" className="sr-only">
-      Email address
-    </label>
+const NewsletterForm = ({ form }) => {
+  const { status, isSubmitting, handleSubmit } =
+    useFormSubmit(sendNewsletterEmail);
 
-    <input
-      id="newsletter-email"
-      name="email"
-      type="email"
-      required
-      autoComplete="email"
-      placeholder={form.placeholder}
-      className="
-        h-[40px]
-        min-w-0 flex-1
-        rounded-full
-        bg-transparent
-        px-4
-        text-xs
-        text-black
-        outline-none
-        placeholder:text-gray-400
-        sm:h-[70px]
-        sm:px-8
-        sm:text-lg
-      "
-    />
+  return (
+    <>
+      <form
+        onSubmit={(event) => handleSubmit(event, "newsletter")}
+        aria-busy={isSubmitting}
+        className="
+          mt-8
+          flex w-full max-w-[950px]
+          items-center
+          rounded-full
+          bg-foreground
+          p-[5px]
+          sm:mt-12
+          sm:p-[8px]
+        "
+      >
+        <FormField
+          name="email"
+          type="email"
+          label="Email address"
+          placeholder={form.placeholder}
+          autoComplete="email"
+          required
+          maxLength={254}
+          disabled={isSubmitting}
+          variant="newsletter"
+          wrapperClassName="contents"
+        />
 
-    <button
-      type="submit"
-      className="
-        flex
-        min-h-[40px]
-        min-w-[100px]
-        shrink-0
-        cursor-pointer
-        items-center
-        justify-center
-        rounded-full
-        bg-brand-primary
-        px-4
-        text-[10px]
-        font-medium
-        text-foreground
-        transition-opacity
-        hover:opacity-90
-        focus-visible:outline-2
-        focus-visible:outline-offset-2
-        focus-visible:outline-brand-primary
-        sm:min-h-[70px]
-        sm:min-w-[260px]
-        sm:text-lg
-      "
-    >
-      {form.buttonText}
-    </button>
-  </form>
-);
+        <button
+          type="submit"
+          disabled={isSubmitting}
+          className="
+            flex
+            min-h-[40px]
+            min-w-[100px]
+            shrink-0
+            cursor-pointer
+            items-center
+            justify-center
+            rounded-full
+            bg-brand-primary
+            px-4
+            text-[10px]
+            font-medium
+            text-foreground
+            transition-opacity
+            hover:opacity-90
+            focus-visible:outline-2
+            focus-visible:outline-offset-2
+            focus-visible:outline-brand-primary
+            disabled:cursor-not-allowed
+            disabled:opacity-60
+            sm:min-h-[70px]
+            sm:min-w-[260px]
+            sm:text-lg
+          "
+        >
+          {isSubmitting ? "Subscribing..." : form.buttonText}
+        </button>
+      </form>
+
+      <div className="mt-3 text-sm text-foreground sm:text-base">
+        <p role="status" aria-live="polite" aria-atomic="true">
+          {status === "success" &&
+            "Thank you! Your subscription request has been submitted."}
+        </p>
+
+        {status === "error" && (
+          <p role="alert">
+            Unable to submit your email. Please try again.
+          </p>
+        )}
+      </div>
+    </>
+  );
+};
 
 export function NewsletterSection() {
   return (
@@ -124,10 +141,11 @@ export function NewsletterSection() {
           fill
           sizes="(min-width: 1280px) 1280px, 100vw"
           className="
-          -z-10
-          object-cover
-          object-center
-          scale-[1.02]"
+            -z-10
+            object-cover
+            object-center
+            scale-[1.02]
+          "
         />
 
         <div

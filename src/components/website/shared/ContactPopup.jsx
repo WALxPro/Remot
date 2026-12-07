@@ -1,7 +1,10 @@
 "use client";
 
 import { AnimatePresence, motion } from "framer-motion";
+import { useEffect, useRef } from "react";
 import { HiX } from "react-icons/hi";
+import { InquiryForm } from "@/components/website/shared/InquiryForm";
+import { INQUIRY_FIELDS } from "@/config/website/forms";
 
 const SERVICES = [
   { title: "ILLUSTRATION", rotate: 8, x: 10 },
@@ -11,12 +14,6 @@ const SERVICES = [
   { title: "SOCIAL MEDIA", rotate: -6, x: 10 },
   { title: "GRAPHIC DESIGN", rotate: 5, x: -5 },
   { title: "WEB DEVELOPMENT", rotate: -5, x: 10 },
-];
-
-const FIELDS = [
-  { label: "Name", type: "text", name: "name" },
-  { label: "Email", type: "email", name: "email" },
-  { label: "Phone Number", type: "tel", name: "phone" },
 ];
 
 // ANIMATED SERVICE TAGS
@@ -91,56 +88,53 @@ function PopupForm() {
         </span>
       </h2>
 
-      <form className="flex flex-col gap-3">
-        {FIELDS.map((field) => (
-          <div
-            key={field.name}
-            className="flex flex-col gap-1.5"
-          >
-            <label
-              htmlFor={`popup-${field.name}`}
-              className="text-sm text-black"
-            >
-              {field.label}
-            </label>
-
-            <input
-              id={`popup-${field.name}`}
-              type={field.type}
-              className="
-                h-[44px] w-full
-                rounded-[5px]
-                border border-black/20
-                bg-transparent
-                px-3 text-black
-                outline-none
-                transition-colors
-                focus:border-brand-primary
-              "
-            />
-          </div>
-        ))}
-
-        <button
-          type="button"
-          className="
-            mt-2 h-[50px] w-full
-            cursor-pointer
-            rounded-[5px]
-            bg-black text-sm text-white
-            transition-colors duration-300
-            hover:bg-brand-primary
-          "
-        >
-          Send
-        </button>
-      </form>
+      <InquiryForm
+        formType="popup"
+        fields={INQUIRY_FIELDS}
+        variant="popup"
+      />
     </div>
   );
 }
 
 // MAIN POPUP
 export function ContactPopup({ isOpen, onClose }) {
+  const dialogRef = useRef(null);
+
+  useEffect(() => {
+    if (!isOpen) return undefined;
+
+    const previouslyFocused = document.activeElement;
+    dialogRef.current
+      ?.querySelector("form input:not([disabled]), form select:not([disabled])")
+      ?.focus();
+
+    return () => previouslyFocused?.focus();
+  }, [isOpen]);
+
+  function handleDialogKeyDown(event) {
+    if (event.key === "Escape") {
+      onClose();
+      return;
+    }
+
+    if (event.key !== "Tab" || !dialogRef.current) return;
+
+    const focusableElements = dialogRef.current.querySelectorAll(
+      'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])',
+    );
+    const firstElement = focusableElements[0];
+    const lastElement = focusableElements[focusableElements.length - 1];
+
+    if (event.shiftKey && document.activeElement === firstElement) {
+      event.preventDefault();
+      lastElement?.focus();
+    } else if (!event.shiftKey && document.activeElement === lastElement) {
+      event.preventDefault();
+      firstElement?.focus();
+    }
+  }
+
   return (
     <AnimatePresence>
       {isOpen && (
@@ -159,6 +153,7 @@ export function ContactPopup({ isOpen, onClose }) {
           onClick={onClose}
         >
           <motion.div
+            ref={dialogRef}
             role="dialog"
             aria-modal="true"
             aria-label="Contact us"
@@ -183,6 +178,7 @@ export function ContactPopup({ isOpen, onClose }) {
               damping: 24,
             }}
             onClick={(event) => event.stopPropagation()}
+            onKeyDown={handleDialogKeyDown}
             className="
               relative
               grid w-full max-w-[900px]
