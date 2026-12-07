@@ -31,12 +31,12 @@ export const mobileAppDevelopment = {
 
     images: {
       primary: {
-        src: "/images/service/service-inner-about-2.webp",
+        src: "/images/service/mobile-app-development/service-inner-about-2.webp",
         alt: "Red mobile app interface displayed on a smartphone",
       },
 
       secondary: {
-        src: "/images/service/service-inner-about-1.webp",
+        src: "/images/service/mobile-app-development/service-inner-about-1.webp",
         alt: "Mobile app design displayed on a smartphone",
       },
     },
@@ -168,7 +168,7 @@ export const mobileAppDevelopment = {
     background: "/images/service/ready-work.webp",
 
     image: {
-      src: "/images/service/mobile-service.webp",
+      src: "/images/service/mobile-app-development/mobile-service.webp",
       alt: "Mobile application interface displayed on a smartphone",
     },
 

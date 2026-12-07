@@ -32,12 +32,12 @@ export const mobileAppMaintenance = {
 
     images: {
       primary: {
-        src: "/images/service/app-maintenance/about-1.webp",
+        src: "/images/service/mobile-app-development/app-maintenance/about-1.webp",
         alt: "Mobile application performance monitoring and maintenance dashboard",
       },
 
       secondary: {
-        src: "/images/service/app-maintenance/about-2.webp",
+        src: "/images/service/mobile-app-development/app-maintenance/about-2.webp",
         alt: "Mobile application testing and software optimization",
       },
     },

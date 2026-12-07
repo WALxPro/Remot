@@ -32,12 +32,12 @@ export const androidAppDevelopment = {
 
     images: {
       primary: {
-        src: "/images/service/android/about-1.webp",
+        src: "/images/service/mobile-app-development/android/about-1.webp",
         alt: "Custom Android application displayed on a modern smartphone",
       },
 
       secondary: {
-        src: "/images/service/android/about-2.webp",
+        src: "/images/service/mobile-app-development/android/about-2.webp",
         alt: "Android mobile app interface and development screens",
       },
     },

@@ -32,12 +32,12 @@ export const crossPlatformDevelopment = {
 
     images: {
       primary: {
-        src: "/images/service/cross-platform/about-1.webp",
+        src: "/images/service/mobile-app-development/cross-platform/about-1.webp",
         alt: "Cross-platform mobile application running on Android and iOS devices",
       },
 
       secondary: {
-        src: "/images/service/cross-platform/about-2.webp",
+        src: "/images/service/mobile-app-development/cross-platform/about-2.webp",
         alt: "Cross-platform mobile application interface design",
       },
     },
@@ -169,7 +169,7 @@ export const crossPlatformDevelopment = {
     background: "/images/service/ready-work.webp",
 
     image: {
-      src: "/images/service/mobile-service.webp",
+      src: "/images/service/mobile-app-development/mobile-service.webp",
       alt: "Cross-platform application displayed on multiple mobile devices",
     },
 

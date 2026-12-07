@@ -32,12 +32,12 @@ export const iosAppDevelopment = {
 
     images: {
       primary: {
-        src: "/images/service/ios/about-1.webp",
+        src: "/images/service/mobile-app-development/ios/about-1.webp",
         alt: "Premium iOS application interface displayed on an iPhone",
       },
 
       secondary: {
-        src: "/images/service/ios/about-2.webp",
+        src: "/images/service/mobile-app-development/ios/about-2.webp",
         alt: "Custom iOS application featuring a modern user interface",
       },
     },
@@ -169,7 +169,7 @@ export const iosAppDevelopment = {
     background: "/images/service/ready-work.webp",
 
     image: {
-      src: "/images/service/mobile-service.webp",
+      src: "/images/service/mobile-app-development/mobile-service.webp",
       alt: "Custom iOS application showcased across iPhone and iPad devices",
     },
 

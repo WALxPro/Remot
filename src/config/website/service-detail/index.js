@@ -102,17 +102,18 @@ const serviceDetails = {
   [iosAppDevelopment.slug]: iosAppDevelopment,
   [mobileAppMaintenance.slug]: mobileAppMaintenance,
 
-  //  Inner Services
+  // Illustration & Digital Art Inner Services
   [childrensBookIllustrations.slug]: childrensBookIllustrations,
   [characterDesignDevelopment.slug]: characterDesignDevelopment,
   [digitalPaintingConceptArt.slug]: digitalPaintingConceptArt,
   [bookCoverDesign.slug]: bookCoverDesign,
-  [comicBookGraphicNovelIllustrations.slug]: comicBookGraphicNovelIllustrations,
+  [comicBookGraphicNovelIllustrations.slug]:
+    comicBookGraphicNovelIllustrations,
   [fantasyDndCharacterArt.slug]: fantasyDndCharacterArt,
   [storyboarding.slug]: storyboarding,
   [customIllustrations.slug]: customIllustrations,
 
-  // animation 2D 3D Inner Services
+  // 2D & 3D Animation Inner Services
   [characterAnimation2D.slug]: characterAnimation2D,
   [modeling3DAssetCreation.slug]: modeling3DAssetCreation,
   [motionGraphics.slug]: motionGraphics,
@@ -120,7 +121,7 @@ const serviceDetails = {
   [logoAnimation.slug]: logoAnimation,
   [characterRiggingAnimation.slug]: characterRiggingAnimation,
 
-  // book Design Publishing Inner Services
+  // Book Design & Publishing Inner Services
   [ebookDesignFormatting.slug]: ebookDesignFormatting,
   [bookLayoutTypesetting.slug]: bookLayoutTypesetting,
   [childrensBookFormatting.slug]: childrensBookFormatting,
@@ -139,7 +140,8 @@ const serviceDetails = {
   [professionalVideoEditing.slug]: professionalVideoEditing,
   [youtubeVideoEditing.slug]: youtubeVideoEditing,
   [socialMediaReelsShorts.slug]: socialMediaReelsShorts,
-  [promotionalAdvertisementVideos.slug]: promotionalAdvertisementVideos,
+  [promotionalAdvertisementVideos.slug]:
+    promotionalAdvertisementVideos,
   [colorGradingVisualEffects.slug]: colorGradingVisualEffects,
 
   // Website Design & Development Inner Services
@@ -155,13 +157,15 @@ const serviceDetails = {
 
   // Digital Marketing Inner Services
   [searchEngineOptimization.slug]: searchEngineOptimization,
-  [socialMediaMarketingManagement.slug]: socialMediaMarketingManagement,
+  [socialMediaMarketingManagement.slug]:
+    socialMediaMarketingManagement,
   [googleAdsPpcAdvertising.slug]: googleAdsPpcAdvertising,
   [metaAds.slug]: metaAds,
   [contentMarketingStrategy.slug]: contentMarketingStrategy,
   [emailMarketingAutomation.slug]: emailMarketingAutomation,
   [influencerMarketingOutreach.slug]: influencerMarketingOutreach,
-  [digitalMarketingStrategyConsulting.slug]: digitalMarketingStrategyConsulting,
+  [digitalMarketingStrategyConsulting.slug]:
+    digitalMarketingStrategyConsulting,
   [conversionRateOptimization.slug]: conversionRateOptimization,
   [analyticsTrackingPerformanceReporting.slug]:
     analyticsTrackingPerformanceReporting,
@@ -192,8 +196,26 @@ const serviceDetails = {
   [aiTechnologyConsulting.slug]: aiTechnologyConsulting,
 };
 
+// Services that retain the original Figma launch layout
+const figmaLaunchServices = new Set([
+  mobileAppDevelopment.slug,
+  crossPlatformDevelopment.slug,
+  androidAppDevelopment.slug,
+  iosAppDevelopment.slug,
+  mobileAppMaintenance.slug,
+]);
+
 export function getServiceBySlug(slug) {
-  return Object.hasOwn(serviceDetails, slug) ? serviceDetails[slug] : null;
+  if (!Object.hasOwn(serviceDetails, slug)) {
+    return null;
+  }
+
+  return {
+    ...serviceDetails[slug],
+    launchVariant: figmaLaunchServices.has(slug)
+      ? "figma"
+      : "default",
+  };
 }
 
 export function getServiceSlugs() {

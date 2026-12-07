@@ -11,20 +11,33 @@ import { ServiceLaunch } from "./sections/ServiceLaunch";
 
 export function ServiceDetailPage({ service }) {
   return (
-    <div className="service-inner-background ">
-      {service.hero && <ServiceDetailHero hero={service.hero} />}
+    <div className="service-inner-background">
+      {service.hero && (
+        <ServiceDetailHero hero={service.hero} />
+      )}
 
-      {service.overview && <ServiceOverview {...service.overview} />}
+      {service.overview && (
+        <ServiceOverview {...service.overview} />
+      )}
 
       {service.developmentServices && (
         <ServiceDevelopment {...service.developmentServices} />
       )}
 
-      {service.serviceCta && <ServiceCTA {...service.serviceCta} />}
+      {service.serviceCta && (
+        <ServiceCTA {...service.serviceCta} />
+      )}
 
-      {service.process && <ServiceProcess {...service.process} />}
+      {service.process && (
+        <ServiceProcess {...service.process} />
+      )}
 
-      {service.launch && <ServiceLaunch {...service.launch} />}
+      {service.launch && (
+        <ServiceLaunch
+          {...service.launch}
+          variant={service.launchVariant ?? "default"}
+        />
+      )}
 
       <StudioBanner />
       <FaqSection />
