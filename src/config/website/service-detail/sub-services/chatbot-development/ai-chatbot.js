@@ -27,11 +27,11 @@ export const aiChatbot = {
     "description": "Customers often express the same question in many different ways, making rigid conversation flows unsuitable for some business needs. Our AI chatbot development services help you create assistants that respond to natural language while staying aligned with your organization’s information and communication standards. We define appropriate use cases, prepare knowledge sources, and design prompts and retrieval workflows that support relevant answers. Whether you need a website assistant, an internal knowledge chatbot, or an AI-powered customer support experience, we tailor the solution to your requirements. We also incorporate fallback responses, human handoff options, and appropriate data handling controls. Through structured evaluation and refinement, we help you build a useful assistant while recognizing that AI-generated answers may require verification.",
     "images": {
       "primary": {
-        "src": "/images/service/chatbot-development/about-1.webp",
+        "src": "/images/service/chatbot-development/ai-chatbot/about-1.webp",
         "alt": "AI Chatbot conversation design and planning"
       },
       "secondary": {
-        "src": "/images/service/chatbot-development/about-2.webp",
+        "src": "/images/service/chatbot-development/ai-chatbot/about-2.webp",
         "alt": "AI Chatbot interface and workflow development"
       }
     },

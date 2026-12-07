@@ -27,11 +27,11 @@ export const rulesBasedChatbot = {
     "description": "Not every customer interaction requires artificial intelligence. For predictable enquiries and clearly defined business processes, a rules-based chatbot offers a practical way to guide users through a structured conversation. Our development team works with you to identify common questions, map decision paths, and write clear responses that reflect your brand voice. Whether you want to automate FAQs, qualify leads, guide visitors toward products, or collect appointment requests, we create conversational flows tailored to your requirements. We pay attention to clear navigation, useful fallback messages, and human support options when users need assistance outside predefined scenarios. From initial workflow design to implementation and testing, we focus on making your chatbot easy to understand, maintain, and update as your business evolves.",
     "images": {
       "primary": {
-        "src": "/images/service/chatbot-development/about-1.webp",
+        "src": "/images/service/chatbot-development/rules-based-chatbotabout-1.webp",
         "alt": "Rules Based Chatbot conversation design and planning"
       },
       "secondary": {
-        "src": "/images/service/chatbot-development/about-2.webp",
+        "src": "/images/service/chatbot-development/rules-based-chatbotabout-2.webp",
         "alt": "Rules Based Chatbot interface and workflow development"
       }
     },
