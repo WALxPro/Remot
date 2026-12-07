@@ -27,11 +27,11 @@ export const influencerMarketingOutreach = {
     "description": "Effective digital marketing begins with understanding what your customers need and how your business can serve them. Our influencer marketing & outreach services are designed for brands seeking credible creator partnerships and relevant audience exposure. We research creator relevance, content quality, audience alignment, and the practical requirements of each collaboration. We coordinate expectations and track agreed deliverables while respecting creator relationships and applicable advertising disclosures. Whether you are starting from scratch or improving an established marketing program, we tailor our recommendations to your objectives, resources, and existing capabilities. From initial research to implementation and ongoing review, we work collaboratively to help you build collaborative creator campaigns with clear expectations and measurable objectives. We focus on clear communication, practical priorities, and informed decisions throughout the project.",
     "images": {
       "primary": {
-        "src": "/images/service/digital-marketing/about-1.webp",
+        "src": "/images/service/digital-marketing/influencer-marketing-and-outreachabout-1.webp",
         "alt": "Influencer Marketing & Outreach planning and strategy"
       },
       "secondary": {
-        "src": "/images/service/digital-marketing/about-2.webp",
+        "src": "/images/service/digital-marketing/influencer-marketing-and-outreach/about-2.webp",
         "alt": "Influencer Marketing & Outreach campaign development and performance analysis"
       }
     },

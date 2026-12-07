@@ -27,11 +27,11 @@ export const contentMarketingStrategy = {
     "description": "Effective digital marketing begins with understanding what your customers need and how your business can serve them. Our content marketing & strategy services are designed for businesses that want to educate, attract, and retain customers through useful content. We examine your existing content, audience questions, and the stages of the customer journey that need better information. Every content recommendation is shaped by relevance, editorial quality, and a clear purpose rather than publishing volume alone. Whether you are starting from scratch or improving an established marketing program, we tailor our recommendations to your objectives, resources, and existing capabilities. From initial research to implementation and ongoing review, we work collaboratively to help you create a purposeful editorial program aligned with audience needs and business priorities. We focus on clear communication, practical priorities, and informed decisions throughout the project.",
     "images": {
       "primary": {
-        "src": "/images/service/digital-marketing/about-1.webp",
+        "src": "/images/service/digital-marketing/content-marketing-and-strategy/about-1.webp",
         "alt": "Content Marketing & Strategy planning and strategy"
       },
       "secondary": {
-        "src": "/images/service/digital-marketing/about-2.webp",
+        "src": "/images/service/digital-marketing/content-marketing-and-strategy/about-2.webp",
         "alt": "Content Marketing & Strategy campaign development and performance analysis"
       }
     },

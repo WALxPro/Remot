@@ -27,11 +27,11 @@ export const emailMarketingAutomation = {
     "description": "Effective digital marketing begins with understanding what your customers need and how your business can serve them. Our email marketing & automation services are designed for businesses nurturing permission-based subscriber and customer relationships. We review subscriber permissions, email platforms, existing flows, and opportunities to improve communication across the customer lifecycle. Our approach emphasizes relevant messaging, accessible unsubscribe options, and responsible sending practices. Whether you are starting from scratch or improving an established marketing program, we tailor our recommendations to your objectives, resources, and existing capabilities. From initial research to implementation and ongoing review, we work collaboratively to help you deliver relevant messages throughout the customer lifecycle with thoughtful automation. We focus on clear communication, practical priorities, and informed decisions throughout the project.",
     "images": {
       "primary": {
-        "src": "/images/service/digital-marketing/about-1.webp",
+        "src": "/images/service/digital-marketing/email-marketing-and-automation/about-1.webp",
         "alt": "Email Marketing & Automation planning and strategy"
       },
       "secondary": {
-        "src": "/images/service/digital-marketing/about-2.webp",
+        "src": "/images/service/digital-marketing/email-marketing-and-automation/about-2.webp",
         "alt": "Email Marketing & Automation campaign development and performance analysis"
       }
     },

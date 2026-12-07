@@ -27,11 +27,11 @@ export const conversionRateOptimization = {
     "description": "Effective digital marketing begins with understanding what your customers need and how your business can serve them. Our conversion rate optimization (cro) services are designed for businesses seeking more value from existing website traffic. We assess conversion paths, landing pages, and available behavioral evidence to identify where potential customers encounter friction. Recommendations are organized into practical hypotheses, with testing and measurement used where traffic and resources permit. Whether you are starting from scratch or improving an established marketing program, we tailor our recommendations to your objectives, resources, and existing capabilities. From initial research to implementation and ongoing review, we work collaboratively to help you reduce friction and improve the customer journey through evidence-led website improvements. We focus on clear communication, practical priorities, and informed decisions throughout the project.",
     "images": {
       "primary": {
-        "src": "/images/service/digital-marketing/about-1.webp",
+        "src": "/images/service/digital-marketing/conversion-rate-optimization-cro/about-1.webp",
         "alt": "Conversion Rate Optimization (CRO) planning and strategy"
       },
       "secondary": {
-        "src": "/images/service/digital-marketing/about-2.webp",
+        "src": "/images/service/digital-marketing/conversion-rate-optimization-cro/about-2.webp",
         "alt": "Conversion Rate Optimization (CRO) campaign development and performance analysis"
       }
     },

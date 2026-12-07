@@ -27,11 +27,11 @@ export const metaAds = {
     "description": "Effective digital marketing begins with understanding what your customers need and how your business can serve them. Our meta ads (facebook & instagram) services are designed for brands seeking to reach customers across Facebook and Instagram. We review your offer, creative assets, customer journey, and available event data before selecting campaign objectives. Our team develops testable creative variations and evaluates them against the outcomes that matter to your business. Whether you are starting from scratch or improving an established marketing program, we tailor our recommendations to your objectives, resources, and existing capabilities. From initial research to implementation and ongoing review, we work collaboratively to help you create paid social campaigns that connect relevant audiences with compelling offers. We focus on clear communication, practical priorities, and informed decisions throughout the project.",
     "images": {
       "primary": {
-        "src": "/images/service/digital-marketing/about-1.webp",
+        "src": "/images/service/digital-marketing/meta-ads-facebook-and-instagram/about-1.webp",
         "alt": "Meta Ads (Facebook & Instagram) planning and strategy"
       },
       "secondary": {
-        "src": "/images/service/digital-marketing/about-2.webp",
+        "src": "/images/service/digital-marketing/meta-ads-facebook-and-instagram/about-2.webp",
         "alt": "Meta Ads (Facebook & Instagram) campaign development and performance analysis"
       }
     },

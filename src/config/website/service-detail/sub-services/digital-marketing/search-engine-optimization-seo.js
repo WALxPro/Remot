@@ -27,11 +27,11 @@ export const searchEngineOptimization = {
     "description": "Effective digital marketing begins with understanding what your customers need and how your business can serve them. Our search engine optimization (seo) services are designed for businesses seeking sustainable organic visibility. We examine your existing search presence, technical foundations, and the intent behind relevant queries. We prioritize fixes and content opportunities according to their relevance, feasibility, and potential impact. Whether you are starting from scratch or improving an established marketing program, we tailor our recommendations to your objectives, resources, and existing capabilities. From initial research to implementation and ongoing review, we work collaboratively to help you improve discoverability through relevant content, accessible websites, and search-focused improvements. We focus on clear communication, practical priorities, and informed decisions throughout the project.",
     "images": {
       "primary": {
-        "src": "/images/service/digital-marketing/about-1.webp",
+        "src": "/images/service/digital-marketing/search-engine-optimization-seo/about-1.webp",
         "alt": "Search Engine Optimization (SEO) planning and strategy"
       },
       "secondary": {
-        "src": "/images/service/digital-marketing/about-2.webp",
+        "src": "/images/service/digital-marketing/search-engine-optimization-seo/about-2.webp",
         "alt": "Search Engine Optimization (SEO) campaign development and performance analysis"
       }
     },

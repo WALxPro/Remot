@@ -27,11 +27,11 @@ export const googleAdsPpcAdvertising = {
     "description": "Effective digital marketing begins with understanding what your customers need and how your business can serve them. Our google ads & ppc advertising services are designed for businesses looking to reach customers through paid search and other Google ad placements. We assess your offer, landing pages, conversion goals, and the search behavior of potential customers. Campaign decisions are informed by relevant search terms, conversion quality, budget constraints, and available performance data. Whether you are starting from scratch or improving an established marketing program, we tailor our recommendations to your objectives, resources, and existing capabilities. From initial research to implementation and ongoing review, we work collaboratively to help you manage advertising spend around qualified traffic, leads, and measurable outcomes. We focus on clear communication, practical priorities, and informed decisions throughout the project.",
     "images": {
       "primary": {
-        "src": "/images/service/digital-marketing/about-1.webp",
+        "src": "/images/service/digital-marketing/google-ads-and-ppc-advertising/about-1.webp",
         "alt": "Google Ads & PPC Advertising planning and strategy"
       },
       "secondary": {
-        "src": "/images/service/digital-marketing/about-2.webp",
+        "src": "/images/service/digital-marketing/google-ads-and-ppc-advertising/about-2.webp",
         "alt": "Google Ads & PPC Advertising campaign development and performance analysis"
       }
     },

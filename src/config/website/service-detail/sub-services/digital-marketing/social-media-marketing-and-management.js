@@ -27,11 +27,11 @@ export const socialMediaMarketingManagement = {
     "description": "Effective digital marketing begins with understanding what your customers need and how your business can serve them. Our social media marketing & management services are designed for brands building active online communities. We review your current profiles, audience behavior, and the formats that suit each selected platform. Our approach balances consistent publishing with meaningful interactions and a recognizable brand voice. Whether you are starting from scratch or improving an established marketing program, we tailor our recommendations to your objectives, resources, and existing capabilities. From initial research to implementation and ongoing review, we work collaboratively to help you develop a consistent social presence through purposeful content and audience engagement. We focus on clear communication, practical priorities, and informed decisions throughout the project.",
     "images": {
       "primary": {
-        "src": "/images/service/digital-marketing/about-1.webp",
+        "src": "/images/service/digital-marketing/social-media-marketing-and-management/about-1.webp",
         "alt": "Social Media Marketing & Management planning and strategy"
       },
       "secondary": {
-        "src": "/images/service/digital-marketing/about-2.webp",
+        "src": "/images/service/digital-marketing/social-media-marketing-and-management/about-2.webp",
         "alt": "Social Media Marketing & Management campaign development and performance analysis"
       }
     },

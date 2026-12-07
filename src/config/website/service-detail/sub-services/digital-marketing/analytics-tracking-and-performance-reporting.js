@@ -27,11 +27,11 @@ export const analyticsTrackingPerformanceReporting = {
     "description": "Effective digital marketing begins with understanding what your customers need and how your business can serve them. Our analytics, tracking & performance reporting services are designed for teams seeking reliable insight into digital marketing performance. We review your current measurement setup, event definitions, reporting needs, and the reliability of available data. Our approach emphasizes consistent metric definitions, appropriate consent controls, and transparent communication of data limitations. Whether you are starting from scratch or improving an established marketing program, we tailor our recommendations to your objectives, resources, and existing capabilities. From initial research to implementation and ongoing review, we work collaboratively to help you build measurement systems that connect marketing activity to meaningful business outcomes. We focus on clear communication, practical priorities, and informed decisions throughout the project.",
     "images": {
       "primary": {
-        "src": "/images/service/digital-marketing/about-1.webp",
+        "src": "/images/service/digital-marketing/analytics-tracking-and-performance-reporting/about-1.webp",
         "alt": "Analytics, Tracking & Performance Reporting planning and strategy"
       },
       "secondary": {
-        "src": "/images/service/digital-marketing/about-2.webp",
+        "src": "/images/service/digital-marketing/analytics-tracking-and-performance-reporting/about-2.webp",
         "alt": "Analytics, Tracking & Performance Reporting campaign development and performance analysis"
       }
     },

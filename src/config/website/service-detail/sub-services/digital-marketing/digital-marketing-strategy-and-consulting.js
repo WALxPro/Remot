@@ -27,11 +27,11 @@ export const digitalMarketingStrategyConsulting = {
     "description": "Effective digital marketing begins with understanding what your customers need and how your business can serve them. Our digital marketing strategy & consulting services are designed for organizations looking for a clearer direction across digital channels. We assess current marketing activities, customer segments, competitive positioning, and the resources available to your team. Our recommendations distinguish immediate improvements from longer-term initiatives so your team can execute with clear priorities. Whether you are starting from scratch or improving an established marketing program, we tailor our recommendations to your objectives, resources, and existing capabilities. From initial research to implementation and ongoing review, we work collaboratively to help you prioritize marketing initiatives around customer needs, available resources, and business objectives. We focus on clear communication, practical priorities, and informed decisions throughout the project.",
     "images": {
       "primary": {
-        "src": "/images/service/digital-marketing/about-1.webp",
+        "src": "/images/service/digital-marketing/digital-marketing-strategy-and-consulting/about-1.webp",
         "alt": "Digital Marketing Strategy & Consulting planning and strategy"
       },
       "secondary": {
-        "src": "/images/service/digital-marketing/about-2.webp",
+        "src": "/images/service/digital-marketing/digital-marketing-strategy-and-consulting/about-2.webp",
         "alt": "Digital Marketing Strategy & Consulting campaign development and performance analysis"
       }
     },
