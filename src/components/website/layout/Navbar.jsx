@@ -84,8 +84,8 @@ export function Navbar() {
           <Image
             src={NAVBAR.brand.src}
             alt={NAVBAR.brand.alt}
-            width={195}
-            height={57}
+            width={419}
+            height={136}
             priority
             className="h-auto w-[140px] lg:w-[195px]"
           />
@@ -102,7 +102,7 @@ export function Navbar() {
                   aria-expanded={isMegaOpen}
                   aria-controls="services-mega-menu"
                   onMouseEnter={() => setIsMegaOpen(true)}
-                  onClick={() => setIsMegaOpen((prev) => !prev)}
+                  onClick={() => setIsMegaOpen(true)}
                   className={`
                     flex cursor-pointer items-center gap-1
                     text-base transition-colors

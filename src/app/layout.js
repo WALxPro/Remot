@@ -21,8 +21,31 @@ const poppins = localFont({
 });
 
 export const metadata = {
-  title: "Studio Remot",
-  description: "Creativity Has No Borders",
+  title: {
+    default: "Studio Remot | Creative & Digital Agency",
+    template: "%s | Studio Remot",
+  },
+
+  description:
+    "Studio Remot is a creative and digital agency offering branding, graphic design, web development, and digital solutions for businesses worldwide.",
+
+  applicationName: "Studio Remot",
+
+  openGraph: {
+    type: "website",
+    locale: "en_US",
+    siteName: "Studio Remot",
+    title: "Studio Remot | Creative & Digital Agency",
+    description:
+      "Creativity has no borders. Discover creative and digital solutions with Studio Remot.",
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title: "Studio Remot | Creative & Digital Agency",
+    description:
+      "Creativity has no borders. Discover creative and digital solutions with Studio Remot.",
+  },
 };
 
 export default function RootLayout({ children }) {

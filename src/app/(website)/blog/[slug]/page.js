@@ -18,9 +18,45 @@ export async function generateMetadata({ params }) {
     notFound();
   }
 
+  const title = post.metaTitle?.trim() || post.title;
+
+  const description =
+    post.metaDescription?.trim() ||
+    post.description?.trim() ||
+    `Read ${post.title} on the Studio Remot blog.`;
+
+  const images = post.featuredImage?.startsWith("https://")
+    ? [{ url: post.featuredImage, alt: post.title }]
+    : [];
+
   return {
-    title: post.metaTitle || post.title,
-    description: post.metaDescription || post.description,
+    title: {
+      absolute: title,
+    },
+
+    description,
+
+    openGraph: {
+      title,
+      description,
+      type: "article",
+      siteName: "Studio Remot",
+      locale: "en_US",
+      images,
+      publishedTime: post.publishedAt
+        ? new Date(post.publishedAt).toISOString()
+        : undefined,
+      modifiedTime: post.updatedAt
+        ? new Date(post.updatedAt).toISOString()
+        : undefined,
+    },
+
+    twitter: {
+      card: images.length ? "summary_large_image" : "summary",
+      title,
+      description,
+      images: images.map((image) => image.url),
+    },
   };
 }
 

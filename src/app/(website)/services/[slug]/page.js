@@ -17,21 +17,33 @@ export async function generateMetadata({ params }) {
   const service = getServiceBySlug(slug);
 
   if (!service) {
-    return {};
+    notFound();
   }
 
-  return {
-    title: `${service.title} Services`,
-    description: service.hero.description,
+  const title = /services?$/i.test(service.title.trim())
+    ? service.title.trim()
+    : `${service.title.trim()} Services`;
 
-    alternates: {
-      canonical: `/services/${service.slug}`,
-    },
+  const description =
+    service.hero?.description?.trim() ||
+    `Explore professional ${service.title} solutions from Studio Remot.`;
+
+  return {
+    title,
+    description,
 
     openGraph: {
-      title: `${service.title} Services`,
-      description: service.hero.description,
+      title: `${title} | Studio Remot`,
+      description,
       type: "website",
+      siteName: "Studio Remot",
+      locale: "en_US",
+    },
+
+    twitter: {
+      card: "summary",
+      title: `${title} | Studio Remot`,
+      description,
     },
   };
 }

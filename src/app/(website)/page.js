@@ -1,3 +1,4 @@
+
 import { HomeAbout } from "@/components/website/sections/home/HomeAbout";
 import { HomeHero } from "@/components/website/sections/home/HomeHero";
 import { HomeServices } from "@/components/website/sections/home/HomeServices";
@@ -10,6 +11,30 @@ import { ClientsSection } from "@/components/website/sections/home/ClientsSectio
 import { StudioBanner } from "@/components/website/shared/StudioBanner";
 import { CreativeSection } from "@/components/website/sections/home/CreativeSection";
 import { HomePricingSection } from "@/components/website/sections/home/HomePricingSection";
+
+export const metadata = {
+  title: {
+    absolute: "Studio Remot | Creative & Digital Agency",
+  },
+  description:
+    "Studio Remot delivers branding, graphic design, web development, and creative digital solutions to help businesses grow beyond borders.",
+
+  openGraph: {
+    title: "Studio Remot | Creative & Digital Agency",
+    description:
+      "Discover creative and digital solutions designed to help your business stand out. Creativity has no borders.",
+    type: "website",
+    siteName: "Studio Remot",
+    locale: "en_US",
+  },
+
+  twitter: {
+    card: "summary",
+    title: "Studio Remot | Creative & Digital Agency",
+    description:
+      "Branding, design, development, and creative digital solutions without borders.",
+  },
+};
 
 export default function Home() {
   return (
