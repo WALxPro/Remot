@@ -57,20 +57,21 @@ export const blogTextFields = {
     .optional(),
 };
 
-
 export const blogSlugSchema = z
   .string()
   .trim()
   .min(1, "Slug is required")
-  .max(255)
+  .max(255, "Slug cannot exceed 255 characters")
   .regex(
     /^[a-z0-9]+(?:-[a-z0-9]+)*$/,
-    "Invalid slug format"
+    "Slug must contain lowercase letters, numbers and single hyphens only"
   );
 
 
 const blogFields = z.strictObject({
   ...blogTextFields,
+
+  slug: blogSlugSchema.optional(),
 
   featuredImage: featuredImageUrlSchema
     .nullable()
@@ -112,6 +113,8 @@ function hasMeaningfulContent(html) {
 
 export const blogFormSchema = z.object({
   ...blogTextFields,
+
+  slug: blogSlugSchema,
 
   content: blogTextFields.content.refine(
     hasMeaningfulContent,

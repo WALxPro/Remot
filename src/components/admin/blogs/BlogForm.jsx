@@ -1,6 +1,7 @@
+
 "use client";
 
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { FormProvider, useForm, useWatch } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { useRouter } from "next/navigation";
@@ -20,6 +21,7 @@ import { useBlogMutations } from "@/hooks/useBlog";
 
 const INITIAL_FORM_DATA = {
   title: "",
+  slug: "",
   description: "",
   content: "",
   category: "",
@@ -32,16 +34,20 @@ const INITIAL_FORM_DATA = {
 export function BlogForm({ initialData = null }) {
   const router = useRouter();
   const uploadedImages = useRef(new WeakMap());
+  const isSlugManuallyEdited = useRef(Boolean(initialData));
 
   const form = useForm({
     resolver: zodResolver(blogFormSchema),
     defaultValues: {
       ...INITIAL_FORM_DATA,
       ...initialData,
+      slug: initialData?.slug ?? "",
       metaTitle: initialData?.metaTitle ?? "",
       metaDescription: initialData?.metaDescription ?? "",
     },
   });
+
+  const { control, setValue } = form;
 
   const [feedback, setFeedback] = useState(null);
   const [isUploading, setIsUploading] = useState(false);
@@ -50,11 +56,37 @@ export function BlogForm({ initialData = null }) {
 
   const title =
     useWatch({
-      control: form.control,
+      control,
       name: "title",
     }) ?? "";
 
-  const slug = generateBlogSlug(title);
+  const slug =
+    useWatch({
+      control,
+      name: "slug",
+    }) ?? "";
+
+  // Automatically generate slug for new blogs only.
+  useEffect(() => {
+    if (initialData || isSlugManuallyEdited.current) {
+      return;
+    }
+
+    setValue("slug", generateBlogSlug(title), {
+      shouldValidate: Boolean(title),
+      shouldDirty: true,
+    });
+  }, [title, initialData, setValue]);
+
+  function handleSlugChange(value) {
+    isSlugManuallyEdited.current = true;
+
+    setValue("slug", value, {
+      shouldValidate: true,
+      shouldDirty: true,
+      shouldTouch: true,
+    });
+  }
 
   async function persist(values, status) {
     setFeedback(null);
@@ -63,7 +95,9 @@ export function BlogForm({ initialData = null }) {
       let featuredImage = values.featuredImage;
 
       if (isImageFile(featuredImage)) {
-        featuredImage = uploadedImages.current.get(values.featuredImage);
+        featuredImage = uploadedImages.current.get(
+          values.featuredImage
+        );
 
         if (!featuredImage) {
           setFeedback({
@@ -74,11 +108,16 @@ export function BlogForm({ initialData = null }) {
           setIsUploading(true);
 
           try {
-            const image = await uploadBlogImage(values.featuredImage);
+            const image = await uploadBlogImage(
+              values.featuredImage
+            );
 
             featuredImage = image.url;
 
-            uploadedImages.current.set(values.featuredImage, featuredImage);
+            uploadedImages.current.set(
+              values.featuredImage,
+              featuredImage
+            );
           } finally {
             setIsUploading(false);
           }
@@ -87,13 +126,15 @@ export function BlogForm({ initialData = null }) {
 
       const payload = {
         title: values.title,
+        slug: values.slug,
         description: values.description,
         content: values.content,
         featuredImage: featuredImage || null,
         category: values.category,
         status,
         metaTitle: values.metaTitle?.trim() || null,
-        metaDescription: values.metaDescription?.trim() || null,
+        metaDescription:
+          values.metaDescription?.trim() || null,
       };
 
       const blog = initialData
@@ -103,8 +144,11 @@ export function BlogForm({ initialData = null }) {
           })
         : await create.mutateAsync(payload);
 
+      isSlugManuallyEdited.current = true;
+
       form.reset({
         ...payload,
+        slug: blog.slug,
         featuredImage: blog.featuredImage,
         metaTitle: payload.metaTitle ?? "",
         metaDescription: payload.metaDescription ?? "",
@@ -155,7 +199,10 @@ export function BlogForm({ initialData = null }) {
 
   return (
     <FormProvider {...form}>
-      <form onSubmit={(event) => event.preventDefault()} className="space-y-6">
+      <form
+        onSubmit={(event) => event.preventDefault()}
+        className="space-y-6"
+      >
         {feedback && (
           <div
             role="alert"
@@ -176,13 +223,20 @@ export function BlogForm({ initialData = null }) {
 
         <div className="grid grid-cols-1 items-start gap-6 xl:grid-cols-[minmax(0,1fr)_340px]">
           <div className="min-w-0 space-y-6">
-            <BlogBasicInfo slug={slug} />
+            <BlogBasicInfo
+              slug={slug}
+              onSlugChange={handleSlugChange}
+            />
+
             <BlogEditor />
             <BlogSEO />
           </div>
 
           <div className="min-w-0 space-y-6">
-            <BlogPublish onSave={handleSave} isSaving={isSaving} />
+            <BlogPublish
+              onSave={handleSave}
+              isSaving={isSaving}
+            />
 
             <BlogFeaturedImage />
           </div>

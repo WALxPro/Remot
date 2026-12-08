@@ -37,7 +37,7 @@ const paginationSchema = z.object({
     .default(""),
 });
 
-// SANITIZE AND VALIDATE CONTENT
+
 function sanitizeContent(content) {
   const sanitized = sanitizeBlogContent(content);
 
@@ -66,13 +66,39 @@ function sanitizeContent(content) {
   return sanitized;
 }
 
+
 function generateSlug(title) {
   return blogSlugSchema.parse(
     generateBlogSlug(title) || "blog"
   );
 }
 
-async function generateUniqueSlug(title, currentSlug = null) {
+function slugConflictError() {
+  return new z.ZodError([
+    {
+      code: "custom",
+      path: ["slug"],
+      message: "This slug is already in use",
+    },
+  ]);
+}
+
+async function ensureSlugAvailable(
+  slug,
+  currentSlug = null
+) {
+  const existingBlog =
+    await blogRepository.findBlogBySlug(slug);
+
+  if (
+    existingBlog &&
+    existingBlog.slug !== currentSlug
+  ) {
+    throw slugConflictError();
+  }
+}
+
+async function generateUniqueSlug(title) {
   const baseSlug = generateSlug(title);
 
   let slug = baseSlug;
@@ -82,7 +108,7 @@ async function generateUniqueSlug(title, currentSlug = null) {
     const existingBlog =
       await blogRepository.findBlogBySlug(slug);
 
-    if (!existingBlog || existingBlog.slug === currentSlug) {
+    if (!existingBlog) {
       return slug;
     }
 
@@ -96,11 +122,19 @@ async function generateUniqueSlug(title, currentSlug = null) {
   }
 }
 
-// CREATE BLOG
+
 export async function createBlog(data) {
   const validatedData = createBlogSchema.parse(data);
 
-  const slug = await generateUniqueSlug(validatedData.title);
+  let slug = validatedData.slug;
+
+  if (slug) {
+    await ensureSlugAvailable(slug);
+  } else {
+    slug = await generateUniqueSlug(
+      validatedData.title
+    );
+  }
 
   return blogRepository.createBlog({
     ...validatedData,
@@ -109,26 +143,26 @@ export async function createBlog(data) {
   });
 }
 
-// GET ADMIN BLOGS
+
 export async function getBlogs(query = {}) {
   const validatedQuery = paginationSchema.parse(query);
 
   return blogRepository.findAllBlogs(validatedQuery);
 }
 
-// GET BLOG BY SLUG
+
 export async function getBlogBySlug(slug) {
   const validatedSlug = blogSlugSchema.parse(slug);
 
   return blogRepository.findBlogBySlug(validatedSlug);
 }
 
-// GET PUBLISHED BLOGS
+
 export async function getPublishedBlogs() {
   return blogRepository.findPublishedBlogs();
 }
 
-// GET PAGINATED PUBLIC BLOGS
+
 export async function getPaginatedPublishedBlogs({
   page = "1",
   limit = "12",
@@ -144,7 +178,7 @@ export async function getPaginatedPublishedBlogs({
   });
 }
 
-// GET PUBLISHED BLOG BY SLUG
+
 export async function getPublishedBlogBySlug(slug) {
   const result = blogSlugSchema.safeParse(slug);
 
@@ -166,7 +200,7 @@ export async function getPublishedBlogBySlug(slug) {
   };
 }
 
-// GET RELATED PUBLISHED BLOGS
+
 export async function getRelatedPublishedBlogs(category, slug) {
   return blogRepository.findRelatedPublishedBlogs(
     category,
@@ -174,12 +208,11 @@ export async function getRelatedPublishedBlogs(category, slug) {
   );
 }
 
-// GET SITEMAP ENTRIES
+
 export async function getPublishedBlogSitemapEntries() {
   return blogRepository.findPublishedBlogSitemapEntries();
 }
 
-// UPDATE BLOG BY SLUG
 export async function updateBlogBySlug(slug, data) {
   const validatedSlug = blogSlugSchema.parse(slug);
   const updates = updateBlogSchema.parse(data);
@@ -192,11 +225,11 @@ export async function updateBlogBySlug(slug, data) {
   }
 
   if (
-    updates.title !== undefined &&
-    updates.title !== existingBlog.title
+    updates.slug !== undefined &&
+    updates.slug !== existingBlog.slug
   ) {
-    updates.slug = await generateUniqueSlug(
-      updates.title,
+    await ensureSlugAvailable(
+      updates.slug,
       existingBlog.slug
     );
   }
@@ -211,7 +244,6 @@ export async function updateBlogBySlug(slug, data) {
   );
 }
 
-// DELETE BLOG BY SLUG
 export async function deleteBlogBySlug(slug) {
   const validatedSlug = blogSlugSchema.parse(slug);
 
