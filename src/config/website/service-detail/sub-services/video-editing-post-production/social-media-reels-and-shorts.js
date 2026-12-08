@@ -27,11 +27,11 @@ export const socialMediaReelsShorts = {
     "description": "Every successful video begins with a clear understanding of the story it needs to tell. Our social media reels & shorts services help brands, influencers, and social media teams transform raw clips into compelling short-form videos designed for mobile audiences. Whether you are working on Instagram Reels, YouTube Shorts, and TikTok content, we develop an approach that fits your project rather than relying on a fixed editing style. We review platform requirements, audience interests, campaign goals, and brand voice before establishing a creative direction. Throughout production, we pay close attention to opening hooks, vertical framing, captions, rhythm, and transitions. From initial assembly to final refinement, our collaborative workflow allows you to review the creative direction and share feedback. The result is platform-ready short videos that communicate quickly and clearly.",
     "images": {
       "primary": {
-        "src": "/images/service/video-editing-post-production/about-1.webp",
+        "src": "/images/service/video-editing-post-production/social-media-reels-and-shorts/about-1.webp",
         "alt": "Social Media Reels & Shorts creative production workflow"
       },
       "secondary": {
-        "src": "/images/service/video-editing-post-production/about-2.webp",
+        "src": "/images/service/video-editing-post-production/social-media-reels-and-shorts/about-2.webp",
         "alt": "Professional social media reels & shorts project preview"
       }
     },

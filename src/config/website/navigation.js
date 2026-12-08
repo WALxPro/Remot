@@ -83,7 +83,6 @@ export const SERVICE_MEGA_MENU = [
       "YouTube Video Editing",
       "Social Media Reels & Shorts",
       "Promotional & Advertisement Videos",
-      "Color Grading & Visual Effects",
     ],
   ),
 

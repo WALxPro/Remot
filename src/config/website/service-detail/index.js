@@ -36,7 +36,6 @@ import { professionalVideoEditing } from "./sub-services/video-editing-post-prod
 import { youtubeVideoEditing } from "./sub-services/video-editing-post-production/youtube-video-editing";
 import { socialMediaReelsShorts } from "./sub-services/video-editing-post-production/social-media-reels-and-shorts";
 import { promotionalAdvertisementVideos } from "./sub-services/video-editing-post-production/promotional-and-advertisement-videos";
-import { colorGradingVisualEffects } from "./sub-services/video-editing-post-production/color-grading-and-visual-effects";
 import { websiteDesignDevelopment } from "./main-services/website-design-development";
 import { websiteDevelopment } from "./sub-services/website-design-development/website-development";
 import { businessWebsites } from "./sub-services/website-design-development/business-websites";
@@ -142,7 +141,6 @@ const serviceDetails = {
   [socialMediaReelsShorts.slug]: socialMediaReelsShorts,
   [promotionalAdvertisementVideos.slug]:
     promotionalAdvertisementVideos,
-  [colorGradingVisualEffects.slug]: colorGradingVisualEffects,
 
   // Website Design & Development Inner Services
   [websiteDevelopment.slug]: websiteDevelopment,

@@ -27,11 +27,11 @@ export const promotionalAdvertisementVideos = {
     "description": "Every successful video begins with a clear understanding of the story it needs to tell. Our promotional & advertisement videos services help businesses, agencies, and marketing teams create persuasive promotional videos that communicate your offer and brand message. Whether you are working on product launches, paid social campaigns, and brand promotions, we develop an approach that fits your project rather than relying on a fixed editing style. We review campaign objectives, target audience, key messages, and placement requirements before establishing a creative direction. Throughout production, we pay close attention to product presentation, storytelling, calls to action, and brand consistency. From initial assembly to final refinement, our collaborative workflow allows you to review the creative direction and share feedback. The result is campaign-ready video assets tailored to your marketing objectives.",
     "images": {
       "primary": {
-        "src": "/images/service/video-editing-post-production/about-1.webp",
+        "src": "/images/service/video-editing-post-production/promotional-and-advertisement-videos/about-1.webp",
         "alt": "Promotional & Advertisement Videos creative production workflow"
       },
       "secondary": {
-        "src": "/images/service/video-editing-post-production/about-2.webp",
+        "src": "/images/service/video-editing-post-production/promotional-and-advertisement-videos/about-2.webp",
         "alt": "Professional promotional & advertisement videos project preview"
       }
     },
