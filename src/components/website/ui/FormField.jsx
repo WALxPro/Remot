@@ -1,4 +1,4 @@
-import { ChevronDown } from "lucide-react";
+import { HiChevronDown as ChevronDown } from "react-icons/hi";
 import { useId } from "react";
 import { twMerge } from "tailwind-merge";
 

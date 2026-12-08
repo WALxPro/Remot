@@ -1,6 +1,9 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ChevronRight, CalendarDays } from "lucide-react";
+import {
+  HiChevronRight as ChevronRight,
+  HiOutlineCalendarDays as CalendarDays,
+} from "react-icons/hi2";
 
 const dateFormatter = new Intl.DateTimeFormat("en-US", {
   day: "numeric",

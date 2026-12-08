@@ -1,6 +1,5 @@
 
-import { ChevronDown } from "lucide-react";
-
+import { HiChevronDown as ChevronDown } from "react-icons/hi";
 export function FaqItem({
   id,
   number,

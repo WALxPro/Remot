@@ -1,7 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowUpRight } from "lucide-react";
-
+import { HiArrowUpRight as ArrowUpRight } from "react-icons/hi2";
 export function BlogCard({ post }) {
   const {
     title,
