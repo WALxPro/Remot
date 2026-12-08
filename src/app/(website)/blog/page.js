@@ -1,8 +1,10 @@
 
+import { notFound } from "next/navigation";
+
 import { BlogArticles } from "@/components/website/sections/blog/BlogArticles";
 import { BlogHero } from "@/components/website/sections/blog/BlogHero";
 
-import { getPublishedBlogs } from "@/server/modules/blog/blog.service";
+import { getPaginatedPublishedBlogs } from "@/server/modules/blog/blog.service";
 
 export const dynamic = "force-dynamic";
 
@@ -29,13 +31,44 @@ export const metadata = {
   },
 };
 
-export default async function BlogPage() {
-  const posts = await getPublishedBlogs();
+export default async function BlogPage({ searchParams }) {
+  const params = await searchParams;
+  const rawPage = params?.page ?? "1";
+
+  if (
+    typeof rawPage !== "string" ||
+    !/^[0-9]+$/.test(rawPage)
+  ) {
+    notFound();
+  }
+
+  const page = Number(rawPage);
+
+  if (
+    !Number.isSafeInteger(page) ||
+    page < 1 ||
+    page > 10000
+  ) {
+    notFound();
+  }
+
+  const { blogs, pagination } =
+    await getPaginatedPublishedBlogs({
+      page,
+      limit: 12,
+    });
+
+  if (page > Math.max(1, pagination.totalPages)) {
+    notFound();
+  }
 
   return (
     <div className="bg-background">
       <BlogHero />
-      <BlogArticles posts={posts} />
+      <BlogArticles
+        posts={blogs}
+        pagination={pagination}
+      />
     </div>
   );
 }

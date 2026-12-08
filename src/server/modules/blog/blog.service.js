@@ -1,9 +1,10 @@
+
 import "server-only";
 import { z } from "zod";
 import sanitizeHtml from "sanitize-html";
 
 import * as blogRepository from "./blog.repository";
-import { generateBlogSlug } from "@/utils/generateBlogSlug"
+import { generateBlogSlug } from "@/utils/generateBlogSlug";
 import { sanitizeBlogContent } from "@/server/utils/sanitizeBlogContent";
 
 import {
@@ -108,22 +109,42 @@ export async function createBlog(data) {
   });
 }
 
+// GET ADMIN BLOGS
 export async function getBlogs(query = {}) {
   const validatedQuery = paginationSchema.parse(query);
 
   return blogRepository.findAllBlogs(validatedQuery);
 }
 
+// GET BLOG BY SLUG
 export async function getBlogBySlug(slug) {
   const validatedSlug = blogSlugSchema.parse(slug);
 
   return blogRepository.findBlogBySlug(validatedSlug);
 }
 
+// GET PUBLISHED BLOGS
 export async function getPublishedBlogs() {
   return blogRepository.findPublishedBlogs();
 }
 
+// GET PAGINATED PUBLIC BLOGS
+export async function getPaginatedPublishedBlogs({
+  page = "1",
+  limit = "12",
+} = {}) {
+  const validatedQuery = paginationSchema.parse({
+    page: String(page),
+    limit: String(limit),
+  });
+
+  return blogRepository.findPaginatedPublishedBlogs({
+    page: validatedQuery.page,
+    limit: validatedQuery.limit,
+  });
+}
+
+// GET PUBLISHED BLOG BY SLUG
 export async function getPublishedBlogBySlug(slug) {
   const result = blogSlugSchema.safeParse(slug);
 
@@ -145,6 +166,7 @@ export async function getPublishedBlogBySlug(slug) {
   };
 }
 
+// GET RELATED PUBLISHED BLOGS
 export async function getRelatedPublishedBlogs(category, slug) {
   return blogRepository.findRelatedPublishedBlogs(
     category,
@@ -152,10 +174,12 @@ export async function getRelatedPublishedBlogs(category, slug) {
   );
 }
 
+// GET SITEMAP ENTRIES
 export async function getPublishedBlogSitemapEntries() {
   return blogRepository.findPublishedBlogSitemapEntries();
 }
 
+// UPDATE BLOG BY SLUG
 export async function updateBlogBySlug(slug, data) {
   const validatedSlug = blogSlugSchema.parse(slug);
   const updates = updateBlogSchema.parse(data);

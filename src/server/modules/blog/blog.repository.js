@@ -35,7 +35,6 @@ const PUBLIC_BLOG_COLUMNS = `
 
 const PUBLIC_BLOG_DETAIL_COLUMNS = `${PUBLIC_BLOG_COLUMNS}, content, meta_title AS "metaTitle", meta_description AS "metaDescription"`;
 
-// CREATE BLOG
 export async function createBlog(blog) {
   const {
     title,
@@ -88,7 +87,6 @@ export async function createBlog(blog) {
   return rows[0];
 }
 
-// READ ALL BLOGS WITH PAGINATION AND SEARCH
 export async function findAllBlogs({ page = 1, limit = 10, search = "" } = {}) {
   const offset = (page - 1) * limit;
   const escapedSearch = search.trim().replace(/[\\%_]/g, "\\$&");
@@ -137,7 +135,6 @@ export async function findAllBlogs({ page = 1, limit = 10, search = "" } = {}) {
   };
 }
 
-// READ BLOG BY SLUG
 export async function findBlogBySlug(slug) {
   const { rows } = await pool.query(
     `
@@ -161,6 +158,61 @@ export async function findPublishedBlogBySlug(slug) {
   return rows[0] ?? null;
 }
 
+
+export async function findPaginatedPublishedBlogs({
+  page = 1,
+  limit = 12,
+} = {}) {
+  const safePage =
+    Number.isSafeInteger(page) && page > 0 ? page : 1;
+
+  const safeLimit =
+    Number.isSafeInteger(limit) && limit > 0
+      ? Math.min(limit, 100)
+      : 12;
+
+  const offset = (safePage - 1) * safeLimit;
+
+  if (!Number.isSafeInteger(offset)) {
+    throw new RangeError("Invalid pagination offset");
+  }
+
+  const [blogsResult, countResult] = await Promise.all([
+    pool.query(
+      `
+        SELECT ${PUBLIC_BLOG_COLUMNS}
+        FROM blogs
+        WHERE status = 'published'
+        ORDER BY published_at DESC NULLS LAST,
+                 created_at DESC, id DESC
+        LIMIT $1 OFFSET $2
+      `,
+      [safeLimit, offset],
+    ),
+
+    pool.query(
+      `
+        SELECT COUNT(*) AS total
+        FROM blogs
+        WHERE status = 'published'
+      `,
+    ),
+  ]);
+
+  const total = Number(countResult.rows[0].total);
+
+  return {
+    blogs: blogsResult.rows,
+    pagination: {
+      page: safePage,
+      limit: safeLimit,
+      total,
+      totalPages: Math.ceil(total / safeLimit),
+    },
+  };
+}
+
+
 export async function findRelatedPublishedBlogs(category, slug, limit = 3) {
   const { rows } = await pool.query(`SELECT ${PUBLIC_BLOG_COLUMNS} FROM blogs WHERE status = 'published' AND slug <> $1 ORDER BY (category = $2) DESC, published_at DESC NULLS LAST, created_at DESC LIMIT $3`, [slug, category, limit]);
   return rows;
@@ -171,7 +223,6 @@ export async function findPublishedBlogSitemapEntries() {
   return rows;
 }
 
-// UPDATE BLOG BY SLUG
 export async function updateBlogBySlug(slug, updates) {
   const fields = Object.entries(updates).filter(
     ([key, value]) => Object.hasOwn(BLOG_FIELD_MAP, key) && value !== undefined,
@@ -216,7 +267,6 @@ export async function updateBlogBySlug(slug, updates) {
   return rows[0] ?? null;
 }
 
-// DELETE BLOG BY SLUG
 export async function deleteBlogBySlug(slug) {
   const { rows } = await pool.query(
     `
