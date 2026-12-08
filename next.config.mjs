@@ -1,5 +1,8 @@
+
 /** @type {import('next').NextConfig} */
-const cloudinaryCloudName = process.env.CLOUDINARY_CLOUD_NAME;
+
+const cloudinaryCloudName =
+  process.env.NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME;
 
 const nextConfig = {
   images: {
@@ -8,11 +11,13 @@ const nextConfig = {
           {
             protocol: "https",
             hostname: "res.cloudinary.com",
+            port: "",
             pathname: `/${cloudinaryCloudName}/image/upload/**`,
           },
         ]
       : [],
   },
+
   turbopack: {
     rules: {
       "globals.css": {

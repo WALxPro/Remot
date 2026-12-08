@@ -7,7 +7,11 @@ import { getBlogBySlug } from "@/server/modules/blog/blog.service";
 import { blogSlugSchema } from "@/server/modules/blog/blog.schema";
 
 export const metadata = {
-  title: "Edit Blog | Studio Remot",
+  title: "Edit Blog",
+  robots: {
+    index: false,
+    follow: false,
+  },
 };
 
 export default async function EditBlogPage({ params }) {

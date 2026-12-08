@@ -18,7 +18,7 @@ import {
 } from "@/components/admin/ui/AdminField";
 
 import { useAuth } from "@/hooks/useAuth";
-import { loginSchema } from "@/server/modules/auth/auth.schema";
+import { loginSchema } from "@/lib/validation/auth";
 import { Button } from "@/components/shared-ui/Button";
 
 export function AdminLoginForm() {
