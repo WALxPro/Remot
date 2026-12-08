@@ -1,3 +1,4 @@
+import "server-only";
 import { verifyPassword } from "@/server/utils/password";
 
 import { loginSchema } from "./auth.schema";

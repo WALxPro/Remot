@@ -1,6 +1,6 @@
+import "server-only";
 import { pool } from "@/server/db/connection";
 
-// FIND ADMIN BY EMAIL
 export async function findAdminByEmail(email) {
   const { rows } = await pool.query(
     `
@@ -17,7 +17,6 @@ export async function findAdminByEmail(email) {
   return rows[0] ?? null;
 }
 
-// CREATE SESSION
 export async function createSession({
   adminId,
   tokenHash,
@@ -42,7 +41,6 @@ export async function createSession({
   return rows[0];
 }
 
-// FIND VALID SESSION
 export async function findValidSession(tokenHash) {
   const { rows } = await pool.query(
     `
@@ -63,7 +61,6 @@ export async function findValidSession(tokenHash) {
   return rows[0] ?? null;
 }
 
-// DELETE SESSION
 export async function deleteSession(tokenHash) {
   const { rowCount } = await pool.query(
     `
@@ -76,7 +73,6 @@ export async function deleteSession(tokenHash) {
   return rowCount > 0;
 }
 
-// DELETE EXPIRED SESSIONS
 export async function deleteExpiredSessions() {
   const { rowCount } = await pool.query(
     `

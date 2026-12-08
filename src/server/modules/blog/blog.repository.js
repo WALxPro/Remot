@@ -1,3 +1,4 @@
+import "server-only";
 import { pool } from "@/server/db/connection";
 
 const BLOG_COLUMNS = `

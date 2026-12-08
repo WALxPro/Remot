@@ -1,3 +1,4 @@
+import "server-only";
 import { RateLimiterPostgres } from "rate-limiter-flexible";
 
 import { pool } from "@/server/db/connection";
