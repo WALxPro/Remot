@@ -1,4 +1,6 @@
+
 @import "tailwindcss";
+
 /* =========================
    DESIGN TOKENS
 ========================= */
@@ -55,6 +57,117 @@ h6 {
 }
 
 /* =========================
+   BLOG CONTENT
+========================= */
+
+.blog-content {
+  overflow-wrap: anywhere;
+  line-height: 1.7;
+}
+
+.blog-content :where(h1, h2, h3, h4, h5, h6) {
+  font-weight: 700;
+  line-height: 1.3;
+  margin-block: 1em 0.5em;
+}
+
+.blog-content :where(h1) {
+  font-size: 2em;
+}
+
+.blog-content :where(h2) {
+  font-size: 1.5em;
+}
+
+.blog-content :where(h3) {
+  font-size: 1.25em;
+}
+
+.blog-content :where(h4) {
+  font-size: 1.125em;
+}
+
+.blog-content :where(h5) {
+  font-size: 1em;
+}
+
+.blog-content :where(h6) {
+  font-size: 0.875em;
+}
+
+.blog-content :where(p) {
+  margin-block: 0.75em;
+}
+
+.blog-content :where(ul, ol) {
+  padding-inline-start: 1.5em;
+  margin-block: 1em;
+}
+
+.blog-content :where(ul) {
+  list-style-type: disc;
+}
+
+.blog-content :where(ol) {
+  list-style-type: decimal;
+}
+
+.blog-content :where(li p, td p, th p) {
+  margin-block: 0;
+}
+
+.blog-content :where(blockquote) {
+  border-inline-start: 3px solid currentColor;
+  padding-inline-start: 1em;
+  margin-block: 1em;
+  font-style: italic;
+}
+
+.blog-content :where(a[href]) {
+  color: var(--brand-primary);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.blog-content :where(img) {
+  max-width: 100%;
+  height: auto;
+}
+
+.blog-content :where(figure) {
+  max-width: 100%;
+  margin-block: 1.5em;
+}
+
+.blog-content :where(figcaption) {
+  margin-top: 0.5em;
+  text-align: center;
+}
+
+.blog-content :where(table) {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  border-collapse: collapse;
+  margin-block: 1em;
+}
+
+.blog-content :where(th, td) {
+  border: 1px solid rgb(128 128 128 / 30%);
+  padding: 0.75em;
+}
+
+.blog-content :where(pre) {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.blog-content :where(hr) {
+  border-top: 1px solid rgb(128 128 128 / 30%);
+  margin-block: 1em;
+}
+
+/* =========================
    BACKGROUNDS & GRADIENTS
 ========================= */
 
@@ -78,7 +191,6 @@ h6 {
   background-size: 100% 100%;
 }
 
-
 .contact-background {
   background-color: var(--background);
   background-image: url("/images/contact/contact-bg.webp");
@@ -94,6 +206,7 @@ h6 {
   background-position: center top;
   background-size: 100% 100%;
 }
+
 .portfolio-background {
   background-color: var(--background);
   background-image: url("/images/portfolio/portfolio-bg.webp");
@@ -101,6 +214,7 @@ h6 {
   background-position: center top;
   background-size: 100% 100%;
 }
+
 .about-background {
   background-color: var(--background);
   background-image: url("/images/about/about-bg.webp");
@@ -123,8 +237,6 @@ h6 {
   }
 }
 
-
-
 .bg-footer-image {
   background-color: var(--background);
   background-image: url("/images/shared/footer-bg.webp");
@@ -132,7 +244,6 @@ h6 {
   background-position: center;
   background-size: cover;
 }
-
 
 .footer-watermark {
   color: transparent;
@@ -182,13 +293,10 @@ h6 {
    GLASS EFFECT
 ========================= */
 
-
 @utility glass-text {
   filter: url(#glass-text);
-  /* optional hairline edge like Figma's refraction edge */
   -webkit-text-stroke: 0.5px rgba(255, 255, 255, 0.18);
 }
-
 
 /* =========================
    HOW WE WORK - GLASS
@@ -207,7 +315,6 @@ h6 {
     inset -2px -2px 4px rgba(255, 255, 255, 0.12),
     0 8px 28px rgba(0, 0, 0, 0.12);
 }
-
 
 /* =========================
    SCROLLBAR
@@ -307,7 +414,6 @@ h6 {
   }
 }
 
-
 /* =========================
    STUDIO BANNER
 ========================= */
@@ -326,8 +432,6 @@ h6 {
     letter-spacing: -0.025em;
   }
 }
-
-
 
 @media (max-width: 639px) {
   .portfolio-card {

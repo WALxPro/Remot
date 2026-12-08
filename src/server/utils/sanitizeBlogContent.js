@@ -50,8 +50,56 @@ const ALLOWED_STYLES = {
       /^\d{1,3}(?:\.\d+)?(?:px|pt|em|rem|%)$/,
     ],
 
+    "padding-top": [
+      /^\d{1,3}(?:\.\d+)?(?:px|pt|em|rem|%)$/,
+    ],
+
+    "padding-right": [
+      /^\d{1,3}(?:\.\d+)?(?:px|pt|em|rem|%)$/,
+    ],
+
+    "padding-bottom": [
+      /^\d{1,3}(?:\.\d+)?(?:px|pt|em|rem|%)$/,
+    ],
+
     "padding-left": [
       /^\d{1,3}(?:\.\d+)?(?:px|pt|em|rem|%)$/,
+    ],
+
+    padding: [
+      /^\d{1,3}(?:\.\d+)?(?:px|pt|em|rem|%)(?:\s+\d{1,3}(?:\.\d+)?(?:px|pt|em|rem|%)){0,3}$/,
+    ],
+
+    "text-indent": [
+      /^\d{1,3}(?:\.\d+)?(?:px|pt|em|rem|%)$/,
+    ],
+
+    "vertical-align": [
+      /^(top|middle|bottom|baseline)$/,
+    ],
+
+    width: [
+      /^\d{1,3}(?:\.\d+)?(?:px|%)$/,
+    ],
+
+    height: [
+      /^\d{1,3}(?:\.\d+)?(?:px|%)$/,
+    ],
+
+    border: [
+      /^(?:none|\d{1,3}px\s+(?:solid|dashed|dotted|double)\s+(?:#[a-fA-F0-9]{3,8}|rgba?\([\d\s.,%]+\)|[a-zA-Z]{1,24}))$/,
+    ],
+
+    "border-color": [
+      /^#[a-fA-F0-9]{3,8}$|^rgba?\([\d\s.,%]+\)$|^[a-zA-Z]{1,24}$/,
+    ],
+
+    "border-width": [
+      /^\d{1,3}px$/,
+    ],
+
+    "border-style": [
+      /^(none|solid|dashed|dotted|double)$/,
     ],
 
     "list-style-type": [
@@ -83,17 +131,19 @@ const SANITIZER_CONFIG = {
 
     a: ["href", "target", "rel"],
 
-    img: ["src", "alt", "width", "height"],
+    img: ["src", "alt", "width", "height", "title"],
 
-    td: ["colspan", "rowspan"],
+    table: ["border", "cellpadding", "cellspacing", "width", "height"],
 
-    th: ["colspan", "rowspan", "scope"],
+    td: ["colspan", "rowspan", "width", "height"],
+
+    th: ["colspan", "rowspan", "scope", "width", "height"],
 
     ol: ["start", "reversed"],
 
     li: ["value"],
 
-    col: ["span"],
+    col: ["span", "width"],
   },
 
   allowedStyles: ALLOWED_STYLES,

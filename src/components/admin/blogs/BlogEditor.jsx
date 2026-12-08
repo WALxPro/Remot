@@ -22,42 +22,160 @@ const Editor = dynamic(
   }
 );
 
-function normalizePastedContent(_editor, args) {
-  const containers = args.node.querySelectorAll(
-    "div, section, article, main"
+function isReadableOnDarkBackground(color) {
+  const sample = document.createElement("span");
+  sample.style.color = color;
+  sample.hidden = true;
+  document.body.append(sample);
+
+  const match = getComputedStyle(sample).color.match(/\d+(?:\.\d+)?/g);
+  sample.remove();
+
+  if (!match || match.length < 3) {
+    return true;
+  }
+
+  const [red, green, blue] = match.map(Number);
+  const luminance =
+    (0.2126 * red + 0.7152 * green + 0.0722 * blue) / 255;
+
+  return luminance >= 0.35;
+}
+
+function trimTrailingUrlPunctuation(value) {
+  let url = value;
+
+  while (/[.,!?;:]$/.test(url)) {
+    url = url.slice(0, -1);
+  }
+
+  for (const [closing, opening] of [
+    [")", "("],
+    ["]", "["],
+    ["}", "{"],
+  ]) {
+    while (
+      url.endsWith(closing) &&
+      url.split(closing).length > url.split(opening).length
+    ) {
+      url = url.slice(0, -1);
+    }
+  }
+
+  return url;
+}
+
+function isHttpUrl(value) {
+  try {
+    const url = new URL(value);
+    return (
+      (url.protocol === "http:" || url.protocol === "https:") &&
+      Boolean(url.hostname)
+    );
+  } catch {
+    return false;
+  }
+}
+
+function getPastedTextColor(element, root) {
+  for (
+    let current = element;
+    current;
+    current = current.parentElement
+  ) {
+    if (current.style.color) {
+      return current.style.color;
+    }
+
+    if (current === root) {
+      break;
+    }
+  }
+
+  return "";
+}
+
+function linkifyPastedText(root) {
+  const textNodes = document.createTreeWalker(
+    root,
+    NodeFilter.SHOW_TEXT
   );
+  const nodes = [];
 
-  containers.forEach((element) => {
-    const background = element.style.backgroundColor;
+  while (textNodes.nextNode()) {
+    nodes.push(textNodes.currentNode);
+  }
 
-    const isWhiteBackground =
-      background === "rgb(255, 255, 255)" ||
-      background === "#ffffff" ||
-      background === "white";
+  nodes.forEach((textNode) => {
+    const parent = textNode.parentElement;
 
-    if (!isWhiteBackground) {
+    if (!parent || parent.closest("a, code, pre")) {
       return;
     }
 
-    element.style.removeProperty("background-color");
-    element.style.removeProperty("color");
+    const pattern = /https?:\/\/[^\s<>"']+/gi;
+    const fragment = document.createDocumentFragment();
+    let lastIndex = 0;
+    let match;
+    let changed = false;
 
-    const textElements = element.querySelectorAll(
-      "div, section, article, p, h1, h2, h3, h4, h5, h6, span, li, strong, em, a"
-    );
+    while ((match = pattern.exec(textNode.data)) !== null) {
+      const url = trimTrailingUrlPunctuation(match[0]);
 
-    textElements.forEach((child) => {
-      // Preserve intentionally highlighted content
-      if (
-        child.closest("mark") ||
-        child.closest("[style*='background-color']")
-      ) {
-        return;
+      if (!isHttpUrl(url)) {
+        continue;
       }
 
-      child.style.removeProperty("color");
-    });
+      const urlEnd = match.index + url.length;
+      const color = getPastedTextColor(parent, root);
+      fragment.append(
+        document.createTextNode(textNode.data.slice(lastIndex, match.index))
+      );
+
+      const link = document.createElement("a");
+      link.setAttribute("href", url);
+      link.textContent = url;
+      if (color) {
+        link.style.color = color;
+      }
+      fragment.append(link);
+      fragment.append(
+        document.createTextNode(
+          textNode.data.slice(urlEnd, match.index + match[0].length)
+        )
+      );
+
+      lastIndex = match.index + match[0].length;
+      changed = true;
+    }
+
+    if (changed) {
+      fragment.append(
+        document.createTextNode(textNode.data.slice(lastIndex))
+      );
+      textNode.parentNode.replaceChild(fragment, textNode);
+    }
   });
+}
+
+function normalizePastedContent(_editor, args) {
+  const elements = [args.node, ...args.node.querySelectorAll("*")];
+
+  elements.forEach((element) => {
+    element.style.removeProperty("background");
+    element.style.removeProperty("background-color");
+    element.style.removeProperty("background-image");
+    element.removeAttribute("background");
+    element.removeAttribute("bgcolor");
+
+    const color = element.style.color;
+
+    if (color && !isReadableOnDarkBackground(color)) {
+      element.style.removeProperty("color");
+    }
+  });
+
+  linkifyPastedText(args.node);
 }
 
 const EDITOR_CONFIG = {
@@ -74,10 +192,7 @@ const EDITOR_CONFIG = {
   // Editor appearance
   skin: "oxide-dark",
 
-  content_css: [
-    "dark",
-    "/styles/blog-content.css",
-  ],
+  content_css: "dark",
 
   body_class: "blog-content",
 
@@ -207,6 +322,22 @@ const EDITOR_CONFIG = {
       box-sizing: border-box;
 
       --article-link-color: #fa32be;
+    }
+
+    body.blog-content :where(a) {
+      color: var(--article-link-color);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    body.blog-content :where(img) {
+      max-width: 100%;
+      height: auto;
+    }
+
+    body.blog-content :where(table) {
+      max-width: 100%;
+      border-collapse: collapse;
     }
 
     body.blog-content[data-mce-placeholder]:not(.mce-visualblocks)::before {
